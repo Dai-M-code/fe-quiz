@@ -1,0 +1,14 @@
+[
+  {
+    "subject": "A",
+    "name": "科目A",
+    "timeLimitSec": 90,
+    "source": "IPA 公表: 科目A 60問・90分（2026年12月時点）"
+  },
+  {
+    "subject": "B",
+    "name": "科目B",
+    "timeLimitSec": 300,
+    "source": "IPA 公表: 科目B 20問・100分（2026年12月時点）"
+  }
+]

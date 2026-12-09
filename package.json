@@ -1,0 +1,21 @@
+{
+  "name": "fe-quiz",
+  "private": true,
+  "version": "0.1.0",
+  "description": "基本情報技術者試験の問題をスマホで1問ずつ解けるクイズアプリ",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "validate:data": "node scripts/validate-data.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
