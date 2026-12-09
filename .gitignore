@@ -1,0 +1,7 @@
+# Claude Code の個人設定（認証情報などが入る可能性があるため管理しない）
+.claude/settings.local.json
+
+# OS・エディタ
+Thumbs.db
+Desktop.ini
+.DS_Store
