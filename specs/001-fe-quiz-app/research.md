@@ -88,8 +88,8 @@ Technical Context で未決だった項目と、その決定理由をまとめ�
 ## R9. IPA 過去問題の利用
 
 - **Decision**: IPA が公開している過去問題・公開問題を使う場合は、問題ごとに出典（年度・区分・問番号）を表示する。
-- **要確認（データ登録の前に行う）**: 問題データを登録する作業の前に、IPA の「過去問題の使用」に関する
-  最新の案内を確認し、条件（出典の書き方など）を [contracts/question-data.md](./contracts/question-data.md) に反映する。
+- **確認済み（2026年12月）**: IPA の「過去問題の使用」に関する案内を確認し、条件（出典の書き方・改変の明記など）を
+  [contracts/question-data.md](./contracts/question-data.md) に反映した。
 - **解説**: IPA は解説を公開していないため、解説は自作とし、`explanationAuthor` で自作であることを示す。
 
 ## R10. スマホからの使い方（公開方法）

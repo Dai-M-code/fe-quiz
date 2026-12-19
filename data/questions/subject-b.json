@@ -133,5 +133,1596 @@
     "explanationAuthor": "self",
     "source": { "type": "original", "label": "自作" },
     "verified": true
+  },
+  {
+    "id": "B-IPA-S01",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。\n\nプログラムを実行すると、“［　　　］”と出力される。" },
+      {
+        "type": "code",
+        "lines": [
+          "整数型: x ← 1",
+          "整数型: y ← 2",
+          "整数型: z ← 3",
+          "x ← y",
+          "y ← z",
+          "z ← x",
+          "yの値 と zの値 をこの順にコンマ区切りで出力する"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "1,2" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "1,3" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "2,1" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "2,3" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "3,1" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "3,2" }] }
+    ],
+    "answer": "カ",
+    "explanation": [
+      { "type": "text", "text": "1行ずつ値を追います。x ← y で x は 2、y ← z で y は 3、z ← x で z は 2 になります。" },
+      { "type": "text", "text": "z ← x の時点で x はもう 2 に変わっているので、z は最初の x の値 1 ではなく 2 です。よって“3,2”と出力されます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問1" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S02",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］～［ c ］に入れる正しい答えの組合せを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 fizzBuzz は、引数で与えられた値が、3 で割り切れて 5 で割り切れない場合は“3 で割り切れる”を、5 で割り切れて 3 で割り切れない場合は“5 で割り切れる”を、3 と 5 で割り切れる場合は“3 と 5 で割り切れる”を返す。それ以外の場合は“3 でも 5 でも割り切れない”を返す。" },
+      {
+        "type": "code",
+        "lines": [
+          "○文字列型: fizzBuzz(整数型: num)",
+          "  文字列型: result",
+          "  if (num が ［ a ］ で割り切れる)",
+          "    result ← \"［ a ］ で割り切れる\"",
+          "  elseif (num が ［ b ］ で割り切れる)",
+          "    result ← \"［ b ］ で割り切れる\"",
+          "  elseif (num が ［ c ］ で割り切れる)",
+          "    result ← \"［ c ］ で割り切れる\"",
+          "  else",
+          "    result ← \"3 でも 5 でも割り切れない\"",
+          "  endif",
+          "  return result"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: 3\nb: 3と5\nc: 5" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: 3\nb: 5\nc: 3と5" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: 3と5\nb: 3\nc: 5" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: 5\nb: 3\nc: 3と5" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "a: 5\nb: 3と5\nc: 3" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [
+      { "type": "text", "text": "if 〜 elseif は上から順に調べ、最初に当てはまったところだけを実行します。" },
+      { "type": "text", "text": "例えば 15 は 3 でも割り切れるので、先に「3 で割り切れる」を調べると“3 と 5 で割り切れる”にたどり着けません。いちばん条件の厳しい「3 と 5」を最初に調べ、そのあとで 3、5 を調べる必要があります。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問2" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S03",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 makeNewArray は、要素数 2 以上の整数型の配列を引数にとり、整数型の配列を返す関数である。関数 makeNewArray を makeNewArray({3, 2, 1, 6, 5, 4}) として呼び出したとき、戻り値の配列の要素番号 5 の値は［　　　］となる。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型の配列: makeNewArray(整数型の配列: in)",
+          "  整数型の配列: out ← {}  // 要素数0の配列",
+          "  整数型: i, tail",
+          "  outの末尾 に in[1]の値 を追加する",
+          "  for (i を 2 から inの要素数 まで 1 ずつ増やす)",
+          "    tail ← out[outの要素数]",
+          "    outの末尾 に (tail ＋ in[i]) の結果を追加する",
+          "  endfor",
+          "  return out"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "5" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "6" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "9" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "11" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "12" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "17" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "21" }] }
+    ],
+    "answer": "カ",
+    "explanation": [
+      { "type": "text", "text": "out の末尾の値に in[i] を足したものを追加していくので、out は「in の先頭からの累積和」になります。" },
+      { "type": "text", "text": "out は 3、3＋2＝5、5＋1＝6、6＋6＝12、12＋5＝17、17＋4＝21 となり、要素番号 5 の値は 17 です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問3" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S04",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］～［ c ］に入れる正しい答えの組合せを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 gcd は、引数で与えられた二つの正の整数 num1 と num2 の最大公約数を、次の(1)～(3)の性質を利用して求める。\n(1) num1 と num2 が等しいとき、num1 と num2 の最大公約数は num1 である。\n(2) num1 が num2 より大きいとき、num1 と num2 の最大公約数は、(num1 − num2) と num2 の最大公約数と等しい。\n(3) num2 が num1 より大きいとき、num1 と num2 の最大公約数は、(num2 − num1) と num1 の最大公約数と等しい。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: gcd(整数型: num1, 整数型: num2)",
+          "  整数型: x ← num1",
+          "  整数型: y ← num2",
+          "  ［ a ］",
+          "    if (［ b ］)",
+          "      x ← x − y",
+          "    else",
+          "      y ← y − x",
+          "    endif",
+          "  ［ c ］",
+          "  return x"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: if (x ≠ y)\nb: x ＜ y\nc: endif" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: if (x ≠ y)\nb: x ＞ y\nc: endif" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: while (x ≠ y)\nb: x ＜ y\nc: endwhile" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: while (x ≠ y)\nb: x ＞ y\nc: endwhile" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "大きい方から小さい方を引く操作を、x と y が等しくなるまで繰り返す必要があるので、a・c は while 〜 endwhile です（if では1回しか引けません）。" },
+      { "type": "text", "text": "x ← x − y を行うのは、性質(2)のとおり x が y より大きいときなので、b は x ＞ y です。例えば gcd(12, 8) は (12, 8) → (4, 8) → (4, 4) となり 4 を返します。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問4" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S05",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 calc は、正の実数 x と y を受け取り、√(x² ＋ y²) の計算結果を返す。関数 calc が使う関数 pow は、第 1 引数として正の実数 a を、第 2 引数として実数 b を受け取り、a の b 乗の値を実数型で返す。" },
+      {
+        "type": "code",
+        "lines": [
+          "○実数型: calc(実数型: x, 実数型: y)",
+          "  return ［　　　］"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "(pow(x, 2) ＋ pow(y, 2)) ÷ pow(2, 0.5)" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "(pow(x, 2) ＋ pow(y, 2)) ÷ pow(x, y)" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "pow(2, pow(x, 0.5)) ＋ pow(2, pow(y, 0.5))" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "pow(pow(pow(2, x), y), 0.5)" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "pow(pow(x, 2) ＋ pow(y, 2), 0.5)" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "pow(x, 2) × pow(y, 2) ÷ pow(x, y)" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "pow(x, y) ÷ pow(2, 0.5)" }] }
+    ],
+    "answer": "オ",
+    "explanation": [
+      { "type": "text", "text": "x² は pow(x, 2)、y² は pow(y, 2) です。平方根は 0.5 乗なので、√(x² ＋ y²) は pow(x² ＋ y², 0.5) と書けます。" },
+      { "type": "text", "text": "よって pow(pow(x, 2) ＋ pow(y, 2), 0.5) が正解です。pow の第1引数が底、第2引数が指数であることに注意します。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問5" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S06",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 rev は 8 ビット型の引数 byte を受け取り、ビットの並びを逆にした値を返す。例えば、関数 rev を rev(01001011) として呼び出すと、戻り値は 11010010 となる。\nなお、演算子 ∧ はビット単位の論理積、演算子 ∨ はビット単位の論理和、演算子 >> は論理右シフト、演算子 << は論理左シフトを表す。例えば、value >> n は value の値を n ビットだけ右に論理シフトし、value << n は value の値を n ビットだけ左に論理シフトする。" },
+      {
+        "type": "code",
+        "lines": [
+          "○8ビット型: rev(8ビット型: byte)",
+          "  8ビット型: rbyte ← byte",
+          "  8ビット型: r ← 00000000",
+          "  整数型: i",
+          "  for (i を 1 から 8 まで 1 ずつ増やす)",
+          "    ［　　　］",
+          "  endfor",
+          "  return r"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "r ← (r << 1) ∨ (rbyte ∧ 00000001)\nrbyte ← rbyte >> 1" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "r ← (r << 7) ∨ (rbyte ∧ 00000001)\nrbyte ← rbyte >> 7" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "r ← (rbyte << 1) ∨ (rbyte >> 7)\nrbyte ← r" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "r ← (rbyte >> 1) ∨ (rbyte << 7)\nrbyte ← r" }] }
+    ],
+    "answer": "ア",
+    "explanation": [
+      { "type": "text", "text": "rbyte ∧ 00000001 で rbyte の最下位ビットを取り出し、r を1ビット左にずらした空き（最下位）に入れます。そのあと rbyte を1ビット右にずらして、次のビットを最下位に持ってきます。" },
+      { "type": "text", "text": "これを8回繰り返すと、byte の右端のビットから順に r の左側へ送り出されるので、並びが逆になります。ウ・エは8ビットを回転させるだけで、並びは逆になりません。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問6" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S07",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 factorial は非負の整数 n を引数にとり、その階乗を返す関数である。非負の整数 n の階乗は n が 0 のときに 1 になり、それ以外の場合は 1 から n までの整数を全て掛け合わせた数となる。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: factorial(整数型: n)",
+          "  if (n ＝ 0)",
+          "    return 1",
+          "  endif",
+          "  return ［　　　］"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "(n − 1) × factorial(n)" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "factorial(n − 1)" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "n" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "n × (n − 1)" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "n × factorial(1)" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "n × factorial(n − 1)" }] }
+    ],
+    "answer": "カ",
+    "explanation": [
+      { "type": "text", "text": "n の階乗は「n × (n − 1) の階乗」と表せるので、自分自身を n − 1 で呼び出す再帰で書けます。n が 0 になったところで 1 を返して止まります。" },
+      { "type": "text", "text": "例えば factorial(3) は 3 × factorial(2) ＝ 3 × 2 × factorial(1) ＝ 3 × 2 × 1 × factorial(0) ＝ 6 です。アは factorial(n) を呼び続けて終わりません。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問7" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S08",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "優先度付きキューを操作するプログラムである。優先度付きキューとは扱う要素に優先度を付けたキューであり、要素を取り出す際には優先度の高いものから順番に取り出される。クラス PrioQueue は優先度付きキューを表すクラスである。クラス PrioQueue の説明を図に示す。ここで、優先度は整数型の値 1, 2, 3 のいずれかであり、小さい値ほど優先度が高いものとする。\n手続 prioSched を呼び出したとき、出力は［　　　］の順となる。" },
+      { "type": "table", "header": ["コンストラクタ", "説明"], "rows": [["PrioQueue()", "空の優先度付きキューを生成する。"]] },
+      { "type": "table", "header": ["メソッド", "戻り値", "説明"], "rows": [["enqueue(文字列型: s, 整数型: prio)", "なし", "優先度付きキューに、文字列 s を要素として、優先度 prio で追加する。"], ["dequeue()", "文字列型", "優先度付きキューからキュー内で最も優先度の高い要素を取り出して返す。最も優先度の高い要素が複数あるときは、そのうちの最初に追加された要素を一つ取り出して返す。"], ["size()", "整数型", "優先度付きキューに格納されている要素の個数を返す。"]] },
+      { "type": "text", "text": "図　クラス PrioQueue の説明" },
+      {
+        "type": "code",
+        "lines": [
+          "○prioSched()",
+          "  PrioQueue: prioQueue ← PrioQueue()",
+          "  prioQueue.enqueue(\"A\", 1)",
+          "  prioQueue.enqueue(\"B\", 2)",
+          "  prioQueue.enqueue(\"C\", 2)",
+          "  prioQueue.enqueue(\"D\", 3)",
+          "  prioQueue.dequeue()  /* 戻り値は使用しない */",
+          "  prioQueue.dequeue()  /* 戻り値は使用しない */",
+          "  prioQueue.enqueue(\"D\", 3)",
+          "  prioQueue.enqueue(\"B\", 2)",
+          "  prioQueue.dequeue()  /* 戻り値は使用しない */",
+          "  prioQueue.dequeue()  /* 戻り値は使用しない */",
+          "  prioQueue.enqueue(\"C\", 2)",
+          "  prioQueue.enqueue(\"A\", 1)",
+          "  while (prioQueue.size() が 0 と等しくない)",
+          "    prioQueue.dequeue() の戻り値を出力",
+          "  endwhile"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "“A”, “B”, “C”, “D”" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "“A”, “B”, “D”, “D”" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "“A”, “C”, “C”, “D”" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "“A”, “C”, “D”, “D”" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "キューの中身を追います。A(1)・B(2)・C(2)・D(3) を入れて2回取り出すと、A と B（同じ優先度2では先に入れた B）が出て、C(2)・D(3) が残ります。" },
+      { "type": "text", "text": "D(3)・B(2) を入れて2回取り出すと、C(2)、B(2) の順に出て、D(3)・D(3) が残ります。最後に C(2)・A(1) を入れて全部取り出すと、A、C、D、D の順に出力されます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問8" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S09",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "手続 order は、図の 2 分木の、引数で指定した節を根とする部分木をたどりながら、全ての節番号を出力する。大域の配列 tree が図の 2 分木を表している。配列 tree の要素は、対応する節の子の節番号を、左の子、右の子の順に格納した配列である。例えば、配列 tree の要素番号 1 の要素は、節番号 1 の子の節番号から成る配列であり、左の子の節番号 2、右の子の節番号 3 を配列 {2, 3} として格納する。\n手続 order を order(1) として呼び出すと、［　　　］の順に出力される。" },
+      { "type": "text", "text": "図　プログラムが扱う 2 分木（数字は節番号）\n・節1 の子: 2（左）、3（右）\n・節2 の子: 4、5　　・節3 の子: 6、7\n・節4 の子: 8、9　　・節5 の子: 10、11\n・節6 の子: 12、13　・節7 の子: 14（左の子だけ）\n・節8〜14 は子をもたない" },
+      {
+        "type": "code",
+        "lines": [
+          "大域: 整数型配列の配列: tree ← {{2, 3}, {4, 5}, {6, 7}, {8, 9},",
+          "                               {10, 11}, {12, 13}, {14}, {}, {}, {},",
+          "                               {}, {}, {}, {}}  // {}は要素数0の配列",
+          "",
+          "○order(整数型: n)",
+          "  if (tree[n]の要素数 が 2 と等しい)",
+          "    order(tree[n][1])",
+          "    nを出力",
+          "    order(tree[n][2])",
+          "  elseif (tree[n]の要素数 が 1 と等しい)",
+          "    order(tree[n][1])",
+          "    nを出力",
+          "  else",
+          "    nを出力",
+          "  endif"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "1, 2, 4, 8, 9, 5, 10, 11, 3, 6, 12, 13, 7, 14" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "8, 4, 9, 2, 10, 5, 11, 1, 12, 6, 13, 3, 14, 7" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "8, 9, 4, 10, 11, 5, 2, 12, 13, 6, 14, 7, 3, 1" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [
+      { "type": "text", "text": "「左の部分木をたどる → 自分を出力 → 右の部分木をたどる」の順なので、中間順（通りがけ順）の走査です。" },
+      { "type": "text", "text": "order(1) はまず左の節2、さらに節4、節8 と左へ下り、8 を出力してから 4、9、2、… と出力します。全体では 8, 4, 9, 2, 10, 5, 11, 1, 12, 6, 13, 3, 14, 7 です。イは先行順、エは後行順です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問9（図を文章に改変）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S10",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "手続 delNode は、単方向リストから、引数 pos で指定された位置の要素を削除する手続である。引数 pos は、リストの要素数以下の正の整数とする。リストの先頭の位置を 1 とする。\nクラス ListElement は、単方向リストの要素を表す。クラス ListElement のメンバ変数の説明を表に示す。ListElement 型の変数はクラス ListElement のインスタンスの参照を格納するものとする。大域変数 listHead には、リストの先頭要素の参照があらかじめ格納されている。" },
+      { "type": "text", "text": "表　クラス ListElement のメンバ変数の説明" },
+      { "type": "table", "header": ["メンバ変数", "型", "説明"], "rows": [["val", "文字型", "要素の値"], ["next", "ListElement", "次の要素の参照\n次の要素がないときの状態は未定義"]] },
+      {
+        "type": "code",
+        "lines": [
+          "大域: ListElement: listHead  // リストの先頭要素が格納されている",
+          "",
+          "○delNode(整数型: pos)  /* posは、リストの要素数以下の正の整数 */",
+          "  ListElement: prev",
+          "  整数型: i",
+          "  if (pos が 1 と等しい)",
+          "    listHead ← listHead.next",
+          "  else",
+          "    prev ← listHead",
+          "    /* posが2と等しいときは繰返し処理を実行しない */",
+          "    for (i を 2 から pos − 1 まで 1 ずつ増やす)",
+          "      prev ← prev.next",
+          "    endfor",
+          "    prev.next ← ［　　　］",
+          "  endif"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "listHead" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "listHead.next" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "listHead.next.next" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "prev" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "prev.next" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "prev.next.next" }] }
+    ],
+    "answer": "カ",
+    "explanation": [
+      { "type": "text", "text": "for を抜けた時点で、prev は削除したい要素（pos 番目）の1つ前、つまり pos − 1 番目の要素を指しています。" },
+      { "type": "text", "text": "削除する要素は prev.next、その次の要素は prev.next.next です。prev.next を prev.next.next に付け替えると、pos 番目の要素を飛ばしてつながり、リストから取り除けます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問10" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S11",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 binSort を binSort(［　　　］) として呼び出すと、戻り値の配列には未定義の要素は含まれておらず、値は昇順に並んでいる。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型の配列: binSort(整数型の配列: data)",
+          "  整数型: n ← dataの要素数",
+          "  整数型の配列: bins ← {n個の未定義の値}",
+          "  整数型: i",
+          "",
+          "  for (i を 1 から n まで 1 ずつ増やす)",
+          "    bins[data[i]] ← data[i]",
+          "  endfor",
+          "",
+          "  return bins"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "{2, 6, 3, 1, 4, 5}" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "{3, 1, 4, 4, 5, 2}" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "{4, 2, 1, 5, 6, 2}" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "{5, 3, 4, 3, 2, 6}" }] }
+    ],
+    "answer": "ア",
+    "explanation": [
+      { "type": "text", "text": "値 v を bins の要素番号 v に入れるので、要素数 n の配列に 1〜n の値がちょうど1回ずつ現れれば、bins は 1, 2, …, n と昇順に埋まります。" },
+      { "type": "text", "text": "アは 1〜6 が1回ずつなので条件を満たします。イは 6 がなく（4 が重複）、ウは 3 がなく、エは 1 がないので、bins に未定義の要素が残ります。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問11" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S12",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 simRatio は、引数として与えられた要素数 1 以上の二つの文字型の配列 s1 と s2 を比較し、要素数が等しい場合は、配列の並びがどの程度似ているかの指標として、（要素番号が同じ要素の文字同士が一致する要素の組みの個数 ÷ s1の要素数）を実数型で返す。例えば、配列の全ての要素が一致する場合の戻り値は 1、いずれの要素も一致しない場合の戻り値は 0 である。\nなお、二つの配列の要素数が等しくない場合は、−1 を返す。\n関数 simRatio に与える s1、s2 及び戻り値の例を表に示す。プログラムでは、配列の領域外を参照してはならないものとする。" },
+      { "type": "text", "text": "表　関数 simRatio に与える s1、s2 及び戻り値の例" },
+      { "type": "table", "header": ["s1", "s2", "戻り値"], "rows": [["{\"a\", \"p\", \"p\", \"l\", \"e\"}", "{\"a\", \"p\", \"p\", \"l\", \"e\"}", "1"], ["{\"a\", \"p\", \"p\", \"l\", \"e\"}", "{\"a\", \"p\", \"r\", \"i\", \"l\"}", "0.4"], ["{\"a\", \"p\", \"p\", \"l\", \"e\"}", "{\"m\", \"e\", \"l\", \"o\", \"n\"}", "0"], ["{\"a\", \"p\", \"p\", \"l\", \"e\"}", "{\"p\", \"e\", \"n\"}", "−1"]] },
+      {
+        "type": "code",
+        "lines": [
+          "○実数型: simRatio(文字型の配列: s1, 文字型の配列: s2)",
+          "  整数型: i, cnt ← 0",
+          "  if (s1の要素数 ≠ s2の要素数)",
+          "    return −1",
+          "  endif",
+          "  for (i を 1 から s1の要素数 まで 1 ずつ増やす)",
+          "    if (［　　　］)",
+          "      cnt ← cnt ＋ 1",
+          "    endif",
+          "  endfor",
+          "  return cnt ÷ s1の要素数  /* 実数として計算する */"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "s1[i] ≠ s2[cnt]" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "s1[i] ≠ s2[i]" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "s1[i] ＝ s2[cnt]" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "s1[i] ＝ s2[i]" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "数えたいのは「要素番号が同じ要素の文字同士が一致する組み」なので、同じ i 番目どうしを比べて、等しいときに cnt を増やします。" },
+      { "type": "text", "text": "例えば apple と april では 1・2番目の a・p だけが一致し、2 ÷ 5 ＝ 0.4 になります。s2[cnt] と比べるア・ウは、比べる位置がずれてしまいます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問12" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S13",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 search は、引数 data で指定された配列に、引数 target で指定された値が含まれていればその要素番号を返し、含まれていなければ −1 を返す。data は昇順に整列されており、値に重複はない。\n関数 search には不具合がある。例えば、data の［　　　］場合は、無限ループになる。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: search(整数型の配列: data, 整数型: target)",
+          "  整数型: low, high, middle",
+          "",
+          "  low ← 1",
+          "  high ← dataの要素数",
+          "",
+          "  while (low ≦ high)",
+          "    middle ← (low ＋ high) ÷ 2 の商",
+          "    if (data[middle] ＜ target)",
+          "      low ← middle",
+          "    elseif (data[middle] ＞ target)",
+          "      high ← middle",
+          "    else",
+          "      return middle",
+          "    endif",
+          "  endwhile",
+          "",
+          "  return −1"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "要素数が 1 で、target がその要素の値と等しい" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "要素数が 2 で、target が data の先頭要素の値と等しい" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "要素数が 2 で、target が data の末尾要素の値と等しい" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "要素に −1 が含まれている" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [
+      { "type": "text", "text": "正しい2分探索では low ← middle ＋ 1、high ← middle − 1 として範囲を必ず狭めます。このプログラムは low ← middle としているので、範囲が狭まらなくなることがあります。" },
+      { "type": "text", "text": "要素数 2 で target が末尾の値のとき、middle ＝ (1 ＋ 2) ÷ 2 の商 ＝ 1 で、data[1] ＜ target なので low ← 1。low も high も変わらず、同じ比較を永遠に繰り返します。イでは最初の比較で見つかるので止まります。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問13" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S14",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "要素数が 1 以上で、昇順に整列済みの配列を基に、配列を特徴づける五つの値を返すプログラムである。\n関数 summarize を summarize({0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1}) として呼び出すと、戻り値は［　　　］である。" },
+      {
+        "type": "code",
+        "lines": [
+          "○実数型: findRank(実数型の配列: sortedData, 実数型: p)",
+          "  整数型: i",
+          "  i ← (p × (sortedDataの要素数 − 1)) の小数点以下を切り上げた値",
+          "  return sortedData[i ＋ 1]",
+          "",
+          "○実数型の配列: summarize(実数型の配列: sortedData)",
+          "  実数型の配列: rankData ← {}  /* 要素数0の配列 */",
+          "  実数型の配列: p ← {0, 0.25, 0.5, 0.75, 1}",
+          "  整数型: i",
+          "  for (i を 1 から pの要素数 まで 1 ずつ増やす)",
+          "    rankDataの末尾 に findRank(sortedData, p[i])の戻り値 を追加する",
+          "  endfor",
+          "  return rankData"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "{0.1, 0.3, 0.5, 0.7, 1}" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "{0.1, 0.3, 0.5, 0.8, 1}" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "{0.1, 0.3, 0.6, 0.7, 1}" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "{0.1, 0.3, 0.6, 0.8, 1}" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "{0.1, 0.4, 0.5, 0.7, 1}" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "{0.1, 0.4, 0.5, 0.8, 1}" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "{0.1, 0.4, 0.6, 0.7, 1}" }] },
+      { "label": "ク", "content": [{ "type": "text", "text": "{0.1, 0.4, 0.6, 0.8, 1}" }] }
+    ],
+    "answer": "ク",
+    "explanation": [
+      { "type": "text", "text": "要素数は 10 なので、i は p × 9 の切り上げです。p ＝ 0 → 0、0.25 → 2.25 を切り上げて 3、0.5 → 4.5 → 5、0.75 → 6.75 → 7、1 → 9 となります。" },
+      { "type": "text", "text": "戻り値は sortedData[i ＋ 1] なので、要素番号 1・4・6・8・10 の値 0.1、0.4、0.6、0.8、1 が並びます。切り上げであることと、＋1 を忘れないことがポイントです。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問14" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-S16",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。二つの［　　　］には、同じ答えが入る。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "Unicode の符号位置を、UTF-8 の符号に変換するプログラムである。本問で数値の後ろに“(16)”と記載した場合は、その数値が 16 進数であることを表す。\nUnicode の各文字には、符号位置と呼ばれる整数値が与えられている。UTF-8 は、Unicode の文字を符号化する方式の一つであり、符号位置が 800(16) 以上 FFFF(16) 以下の文字は、次のように 3 バイトの値に符号化する。\n3 バイトの長さのビットパターンを 1110xxxx 10xxxxxx 10xxxxxx とする。ビットパターンの“x”の箇所に、符号位置を 2 進数で表した値を右詰めで格納し、余った“x”の箇所に、0 を格納する。この 3 バイトの値が UTF-8 の符号である。\n例えば、ひらがなの“あ”の符号位置である 3042(16) を 2 進数で表すと 11000001000010 である。これを、上に示したビットパターンの“x”の箇所に右詰めで格納すると、1110xx11 10000001 10000010 となる。余った二つの“x”の箇所に 0 を格納すると、“あ”の UTF-8 の符号 11100011 10000001 10000010 が得られる。\n関数 encode は、引数で渡された Unicode の符号位置を UTF-8 の符号に変換し、先頭から順に 1 バイトずつ要素に格納した整数型の配列を返す。encode には、引数として、800(16) 以上 FFFF(16) 以下の整数値だけが渡されるものとする。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型の配列: encode(整数型: codePoint)",
+          "  /* utf8Bytesの初期値は、ビットパターンの“x”を全て0に置き換え、",
+          "     8桁ごとに区切って、それぞれを2進数とみなしたときの値 */",
+          "  整数型の配列: utf8Bytes ← {224, 128, 128}",
+          "  整数型: cp ← codePoint",
+          "  整数型: i",
+          "  for (i を utf8Bytesの要素数 から 1 まで 1 ずつ減らす)",
+          "    utf8Bytes[i] ← utf8Bytes[i] ＋ (cp ÷ ［　　　］ の余り)",
+          "    cp ← cp ÷ ［　　　］ の商",
+          "  endfor",
+          "  return utf8Bytes"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "((4 − i) × 2)" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "(2 の (4 − i)乗)" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "(2 の i乗)" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "(i × 2)" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "2" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "6" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "16" }] },
+      { "label": "ク", "content": [{ "type": "text", "text": "64" }] },
+      { "label": "ケ", "content": [{ "type": "text", "text": "256" }] }
+    ],
+    "answer": "ク",
+    "explanation": [
+      { "type": "text", "text": "後ろのバイトから順に、“x”の部分へ cp の下位ビットを詰めていきます。2・3バイト目の“x”はそれぞれ 6 ビットなので、cp の下位 6 ビット（＝ 64 で割った余り）を足し、cp を 64 で割った商にして次へ進みます。" },
+      { "type": "text", "text": "1バイト目の“x”は 4 ビットですが、この時点の cp は 16 未満なので、64 で割った余りを足しても正しく入ります。2 の 6 乗 ＝ 64 です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "基本情報技術者試験 科目B サンプル問題（IPA、2022年公表）問16（下線の表記を一部改変）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R05-01",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］と［ b ］に入れる正しい答えの組合せを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 findPrimeNumbers は、引数で与えられた整数以下の、全ての素数だけを格納した配列を返す関数である。ここで、引数に与える整数は 2 以上である。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型の配列: findPrimeNumbers(整数型: maxNum)",
+          "  整数型の配列: pnList ← {}  // 要素数0の配列",
+          "  整数型: i, j",
+          "  論理型: divideFlag",
+          "  for (i を 2 から ［ a ］ まで 1 ずつ増やす)",
+          "    divideFlag ← true",
+          "",
+          "    /* iの正の平方根の整数部分が2未満のときは、繰返し処理を実行しない */",
+          "    for (j を 2 から iの正の平方根の整数部分 まで 1 ずつ増やす)  // α",
+          "      if (［ b ］)",
+          "        divideFlag ← false",
+          "        αの行から始まる繰返し処理を終了する",
+          "      endif",
+          "    endfor",
+          "    if (divideFlag が true と等しい)",
+          "      pnListの末尾 に iの値 を追加する",
+          "    endif",
+          "  endfor",
+          "  return pnList"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: maxNum\nb: i ÷ j の余り が 0 と等しい" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: maxNum\nb: i ÷ j の商 が 1 と等しくない" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: maxNum ＋ 1\nb: i ÷ j の余り が 0 と等しい" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: maxNum ＋ 1\nb: i ÷ j の商 が 1 と等しくない" }] }
+    ],
+    "answer": "ア",
+    "explanation": [
+      { "type": "text", "text": "「maxNum 以下」の素数を調べるので、i は 2 から maxNum までです（maxNum ＋ 1 まで回すと、maxNum ＋ 1 が素数のとき余分に入ってしまいます）。" },
+      { "type": "text", "text": "i を割り切る j が1つでも見つかれば素数ではないので、b は「i ÷ j の余りが 0」です。調べる j は √i までで十分です（i ＝ p × q なら、p か q の小さい方は √i 以下だからです）。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和5年度 基本情報技術者試験 公開問題 科目B 問1（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R05-02",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。\n\n次のプログラムにおいて、手続 proc2 を呼び出すと、［　　　］の順に出力される。" },
+      {
+        "type": "code",
+        "lines": [
+          "○proc1()",
+          "  \"A\" を出力する",
+          "  proc3()",
+          "",
+          "○proc2()",
+          "  proc3()",
+          "  \"B\" を出力する",
+          "  proc1()",
+          "",
+          "○proc3()",
+          "  \"C\" を出力する"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "“A”, “B”, “B”, “C”" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "“A”, “C”" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "“A”, “C”, “B”, “C”" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "“B”, “A”, “B”, “C”" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "“B”, “C”, “B”, “A”" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "“C”, “B”" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "“C”, “B”, “A”" }] },
+      { "label": "ク", "content": [{ "type": "text", "text": "“C”, “B”, “A”, “C”" }] }
+    ],
+    "answer": "ク",
+    "explanation": [
+      { "type": "text", "text": "proc2 は「proc3 → B を出力 → proc1」の順に実行します。proc3 で “C”、続いて “B” を出力します。" },
+      { "type": "text", "text": "最後の proc1 は “A” を出力したあとに proc3 を呼ぶので、さらに “C” が出力されます。全体で “C”, “B”, “A”, “C” です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和5年度 基本情報技術者試験 公開問題 科目B 問2（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R05-03",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "次の手続 sort は、大域の整数型の配列 data の、引数 first で与えられた要素番号から引数 last で与えられた要素番号までの要素を昇順に整列する。ここで、first ＜ last とする。手続 sort を sort(1, 5) として呼び出すと、/*** α ***/ の行を最初に実行したときの出力は“［　　　］”となる。" },
+      {
+        "type": "code",
+        "lines": [
+          "大域: 整数型の配列: data ← {2, 1, 3, 5, 4}",
+          "",
+          "○sort(整数型: first, 整数型: last)",
+          "  整数型: pivot, i, j",
+          "  pivot ← data[(first ＋ last) ÷ 2 の商]",
+          "  i ← first",
+          "  j ← last",
+          "",
+          "  while (true)",
+          "    while (data[i] ＜ pivot)",
+          "      i ← i ＋ 1",
+          "    endwhile",
+          "    while (pivot ＜ data[j])",
+          "      j ← j − 1",
+          "    endwhile",
+          "    if (i ≧ j)",
+          "      繰返し処理を終了する",
+          "    endif",
+          "    data[i]とdata[j]の値を入れ替える",
+          "    i ← i ＋ 1",
+          "    j ← j − 1",
+          "  endwhile",
+          "  dataの全要素の値を要素番号の順に空白区切りで出力する  /*** α ***/",
+          "  if (first ＜ i − 1)",
+          "    sort(first, i − 1)",
+          "  endif",
+          "  if (j ＋ 1 ＜ last)",
+          "    sort(j ＋ 1, last)",
+          "  endif"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "1 2 3 4 5" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "1 2 3 5 4" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "2 1 3 4 5" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "2 1 3 5 4" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "クイックソートです。sort(1, 5) では pivot ＝ data[3] ＝ 3。i は左から 3 以上の要素を探して data[3] で止まり、j は右から 3 以下の要素を探して同じく data[3] で止まります。" },
+      { "type": "text", "text": "i ≧ j なので入れ替えをせずにループを抜け、α の行で data をそのまま出力します。よって最初の出力は“2 1 3 5 4”です。このあと左右の部分を再帰的に整列していきます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和5年度 基本情報技術者試験 公開問題 科目B 問3（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R05-04",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 add は、引数で指定された正の整数 value を大域の整数型の配列 hashArray に格納する。格納できた場合は true を返し、格納できなかった場合は false を返す。ここで、整数 value を hashArray のどの要素に格納すべきかを、関数 calcHash1 及び calcHash2 を利用して決める。\n手続 test は、関数 add を呼び出して、hashArray に正の整数を格納する。手続 test の処理が終了した直後の hashArray の内容は、［　　　］である。" },
+      {
+        "type": "code",
+        "lines": [
+          "大域: 整数型の配列: hashArray",
+          "",
+          "○論理型: add(整数型: value)",
+          "  整数型: i ← calcHash1(value)",
+          "  if (hashArray[i] ＝ −1)",
+          "    hashArray[i] ← value",
+          "    return true",
+          "  else",
+          "    i ← calcHash2(value)",
+          "    if (hashArray[i] ＝ −1)",
+          "      hashArray[i] ← value",
+          "      return true",
+          "    endif",
+          "  endif",
+          "  return false",
+          "",
+          "○整数型: calcHash1(整数型: value)",
+          "  return (value mod hashArrayの要素数) ＋ 1",
+          "",
+          "○整数型: calcHash2(整数型: value)",
+          "  return ((value ＋ 3) mod hashArrayの要素数) ＋ 1",
+          "",
+          "○test()",
+          "  hashArray ← {5個の −1}",
+          "  add(3)",
+          "  add(18)",
+          "  add(11)"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "{−1, 3, −1, 18, 11}" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "{−1, 11, −1, 3, −1}" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "{−1, 11, −1, 18, −1}" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "{−1, 18, −1, 3, 11}" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "{−1, 18, 11, 3, −1}" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "要素数は 5 です。add(3): calcHash1 は 3 mod 5 ＋ 1 ＝ 4 で、要素4 は空いているので 3 を格納します。" },
+      { "type": "text", "text": "add(18): calcHash1 は 18 mod 5 ＋ 1 ＝ 4 で使用中。calcHash2 は 21 mod 5 ＋ 1 ＝ 2 なので要素2 に格納。add(11): calcHash1 は 11 mod 5 ＋ 1 ＝ 2 で使用中。calcHash2 は 14 mod 5 ＋ 1 ＝ 5 なので要素5 に格納します。結果は {−1, 18, −1, 3, 11} です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和5年度 基本情報技術者試験 公開問題 科目B 問4（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R05-05",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］と［ b ］に入れる正しい答えの組合せを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "コサイン類似度は、二つのベクトルの向きの類似性を測る尺度である。関数 calcCosineSimilarity は、いずれも要素数が n(n≧1) である実数型の配列 vector1 と vector2 を受け取り、二つの配列のコサイン類似度を返す。配列 vector1 が {a₁, a₂, …, aₙ}、配列 vector2 が {b₁, b₂, …, bₙ} のとき、コサイン類似度は次の数式で計算される。ここで、配列 vector1 と配列 vector2 のいずれも、全ての要素に 0 が格納されていることはないものとする。\n\n(a₁b₁ ＋ a₂b₂ ＋ … ＋ aₙbₙ) ÷ ( √(a₁² ＋ a₂² ＋ … ＋ aₙ²) × √(b₁² ＋ b₂² ＋ … ＋ bₙ²) )" },
+      {
+        "type": "code",
+        "lines": [
+          "○実数型: calcCosineSimilarity(実数型の配列: vector1,",
+          "                              実数型の配列: vector2)",
+          "  実数型: similarity, numerator, denominator, temp ← 0",
+          "  整数型: i",
+          "  numerator ← 0",
+          "",
+          "  for (i を 1 から vector1の要素数 まで 1 ずつ増やす)",
+          "    numerator ← numerator ＋ ［ a ］",
+          "  endfor",
+          "",
+          "  for (i を 1 から vector1の要素数 まで 1 ずつ増やす)",
+          "    temp ← temp ＋ vector1[i]の2乗",
+          "  endfor",
+          "  denominator ← tempの正の平方根",
+          "",
+          "  temp ← 0",
+          "  for (i を 1 から vector2の要素数 まで 1 ずつ増やす)",
+          "    temp ← temp ＋ vector2[i]の2乗",
+          "  endfor",
+          "  denominator ← ［ b ］",
+          "",
+          "  similarity ← numerator ÷ denominator",
+          "  return similarity"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: (vector1[i] × vector2[i])の正の平方根\nb: denominator × (tempの正の平方根)" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: (vector1[i] × vector2[i])の正の平方根\nb: denominator ＋ (tempの正の平方根)" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: (vector1[i] × vector2[i])の正の平方根\nb: tempの正の平方根" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: vector1[i] × vector2[i]\nb: denominator × (tempの正の平方根)" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "a: vector1[i] × vector2[i]\nb: denominator ＋ (tempの正の平方根)" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "a: vector1[i] × vector2[i]\nb: tempの正の平方根" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "a: vector1[i]の2乗\nb: denominator × (tempの正の平方根)" }] },
+      { "label": "ク", "content": [{ "type": "text", "text": "a: vector1[i]の2乗\nb: denominator ＋ (tempの正の平方根)" }] },
+      { "label": "ケ", "content": [{ "type": "text", "text": "a: vector1[i]の2乗\nb: tempの正の平方根" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "分子は a₁b₁ ＋ a₂b₂ ＋ … なので、numerator に vector1[i] × vector2[i] を足していきます（a）。" },
+      { "type": "text", "text": "分母は2つの平方根の「積」です。1つ目の平方根はすでに denominator に入っているので、2つ目の平方根（tempの正の平方根）を掛けます（b）。b を tempの正の平方根 にすると、1つ目の平方根が上書きされて消えてしまいます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和5年度 基本情報技術者試験 公開問題 科目B 問5（IPA）（数式の表記を一部改変）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R06-01",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 maximum は、異なる三つの整数を引数で受け取り、そのうちの最大値を返す。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: maximum(整数型: x, 整数型: y, 整数型: z)",
+          "  if (［　　　］)",
+          "    return x",
+          "  elseif (y ＞ z)",
+          "    return y",
+          "  else",
+          "    return z",
+          "  endif"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "x ＞ y" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "x ＞ y and x ＞ z" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "x ＞ y and y ＞ z" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "x ＞ z" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "x ＞ z and z ＞ y" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "z ＞ y" }] }
+    ],
+    "answer": "イ",
+    "explanation": [
+      { "type": "text", "text": "x を返してよいのは、x が y よりも z よりも大きいときだけなので、x ＞ y and x ＞ z です。" },
+      { "type": "text", "text": "例えば x ＝ 2、y ＝ 1、z ＝ 3 のとき、アの x ＞ y だけでは 2 を返してしまいます。ウは x ＝ 3、y ＝ 1、z ＝ 2 のように y ＜ z のとき、x が最大なのに x を返せません。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和6年度 基本情報技術者試験 公開問題 科目B 問1（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R06-02",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 convDecimal は、引数として与えられた、“0”と“1”だけから成る、1 文字以上の文字列を、符号なしの 2 進数と解釈したときの整数値を返す。例えば、引数として“10010”を与えると 18 が返る。\n関数 convDecimal が利用する関数 int は、引数で与えられた文字が“0”なら整数値 0 を返し、“1”なら整数値 1 を返す。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: convDecimal(文字列型: binary)",
+          "  整数型: i, length, result ← 0",
+          "  length ← binaryの文字数",
+          "  for (i を 1 から length まで 1 ずつ増やす)",
+          "    result ← ［　　　］",
+          "  endfor",
+          "  return result"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "result ＋ int(binary の (length − i ＋ 1)文字目の文字)" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "result ＋ int(binary の i文字目の文字)" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "result × 2 ＋ int(binary の (length − i ＋ 1)文字目の文字)" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "result × 2 ＋ int(binary の i文字目の文字)" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "左の桁から1文字ずつ読み、「それまでの値を2倍して、今の桁を足す」を繰り返すと2進数を10進数に直せます。" },
+      { "type": "text", "text": "“10010”なら 1 → 1×2＋0＝2 → 2×2＋0＝4 → 4×2＋1＝9 → 9×2＋0＝18 です。左から読むので i 文字目を使います。ウは右から読むので、ビットの並びが逆の値になってしまいます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和6年度 基本情報技術者試験 公開問題 科目B 問2（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R06-03",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "図 1 に示すグラフの頂点には、1 から順に整数で番号が付けられている。グラフは無向グラフであり、各頂点間には高々一つの辺がある。一つの辺は両端の頂点の番号を要素にもつ要素数 2 の整数型の配列で表現できる。例えば、{1, 3} は頂点 1 と頂点 3 を端点とする辺を表す。グラフ全体は、グラフに含まれる辺を表す要素数 2 の配列を全て格納した配列（以下、辺の配列という）で表現できる。辺の配列の要素数はグラフの辺の個数と等しい。図 1 のグラフは整数型配列の配列 {{1, 3}, {1, 4}, {3, 4}, {2, 4}, {4, 5}} と表現できる。" },
+      { "type": "text", "text": "図 1　グラフの例\n頂点 1〜5。辺は 1−3、1−4、3−4、2−4、4−5 の五つ。" },
+      { "type": "text", "text": "関数 edgesToMatrix は、辺の配列を隣接行列に変換する。隣接行列とは、グラフに含まれる頂点の個数と等しい行数及び列数の正方行列で、i 行 j 列の成分は頂点 i と頂点 j を結ぶ辺があるときに 1 となり、それ以外は 0 となる。行列の対角成分は全て 0 で、無向グラフの場合は対称行列になる。図 1 のグラフを表現する隣接行列を図 2 に示す。" },
+      { "type": "text", "text": "図 2　図 1 のグラフを表現する隣接行列" },
+      { "type": "table", "header": ["", "1", "2", "3", "4", "5"], "rows": [["1", "0", "0", "1", "1", "0"], ["2", "0", "0", "0", "1", "0"], ["3", "1", "0", "0", "1", "0"], ["4", "1", "1", "1", "0", "1"], ["5", "0", "0", "0", "1", "0"]] },
+      { "type": "text", "text": "関数 edgesToMatrix は、引数 edgeList で辺の配列を、引数 nodeNum でグラフの頂点の個数をそれぞれ受け取り、隣接行列を表す整数型の二次元配列を返す。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型の二次元配列: edgesToMatrix(整数型配列の配列: edgeList,",
+          "                                   整数型: nodeNum)",
+          "  整数型の二次元配列: adjMatrix ← {nodeNum行nodeNum列の 0}",
+          "  整数型: i, u, v",
+          "  for (i を 1 から edgeListの要素数 まで 1 ずつ増やす)",
+          "    u ← edgeList[i][1]",
+          "    v ← edgeList[i][2]",
+          "    ［　　　］",
+          "  endfor",
+          "  return adjMatrix"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "adjMatrix[u, u] ← 1" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "adjMatrix[u, u] ← 1\nadjMatrix[v, v] ← 1" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "adjMatrix[u, v] ← 1" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "adjMatrix[u, v] ← 1\nadjMatrix[v, u] ← 1" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "adjMatrix[v, u] ← 1" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "adjMatrix[v, v] ← 1" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "辺 {u, v} があれば、u 行 v 列の成分を 1 にします。無向グラフなので u から v へも v から u へもつながっており、v 行 u 列も 1 にする必要があります（対称行列になる）。" },
+      { "type": "text", "text": "ウ・オだけでは片側しか 1 にならず、対称行列になりません。ア・イ・カは対角成分を 1 にしてしまい、「対角成分は全て 0」に反します。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和6年度 基本情報技術者試験 公開問題 科目B 問3（IPA）（図を文章・表に改変）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R06-04",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 merge は、昇順に整列された整数型の配列 data1 及び data2 を受け取り、これらを併合してできる昇順に整列された整数型の配列を返す。\n関数 merge を merge({2, 3}, {1, 4}) として呼び出すと、/*** α ***/ の行は［　　　］。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型の配列: merge(整数型の配列: data1, 整数型の配列: data2)",
+          "  整数型: n1 ← data1の要素数",
+          "  整数型: n2 ← data2の要素数",
+          "  整数型の配列: work ← {(n1 ＋ n2)個の 未定義の値}",
+          "  整数型: i ← 1",
+          "  整数型: j ← 1",
+          "  整数型: k ← 1",
+          "",
+          "  while ((i ≦ n1) and (j ≦ n2))",
+          "    if (data1[i] ≦ data2[j])",
+          "      work[k] ← data1[i]",
+          "      i ← i ＋ 1",
+          "    else",
+          "      work[k] ← data2[j]",
+          "      j ← j ＋ 1",
+          "    endif",
+          "    k ← k ＋ 1",
+          "  endwhile",
+          "",
+          "  while (i ≦ n1)",
+          "    work[k] ← data1[i]",
+          "    i ← i ＋ 1",
+          "    k ← k ＋ 1",
+          "  endwhile",
+          "",
+          "  while (j ≦ n2)",
+          "    work[k] ← data2[j]  /*** α ***/",
+          "    j ← j ＋ 1",
+          "    k ← k ＋ 1",
+          "  endwhile",
+          "",
+          "  return work"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "実行されない" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "1 回実行される" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "2 回実行される" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "3 回実行される" }] }
+    ],
+    "answer": "イ",
+    "explanation": [
+      { "type": "text", "text": "最初の while で小さい方から取り出します。2 と 1 → 1（data2）、2 と 4 → 2（data1）、3 と 4 → 3（data1）。ここで data1 を使い切ったので（i ＝ 3）、最初の while を抜けます。" },
+      { "type": "text", "text": "data1 の残りはないので2つ目の while は実行されず、3つ目の while で data2 に残った 4 を1回だけ移します。よって α の行は1回実行されます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和6年度 基本情報技術者試験 公開問題 科目B 問4（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R06-05",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］～［ c ］に入れる正しい答えの組合せを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "一度の注文で購入された商品のリストを、注文ごとに記録した注文データがある。表に、注文データの例を示す。" },
+      { "type": "text", "text": "表　注文データの例" },
+      { "type": "table", "header": ["注文番号", "購入された商品のリスト"], "rows": [["1", "A, B, D"], ["2", "A, D"], ["3", "A"], ["4", "A, B, E"], ["5", "B"], ["6", "C, E"]] },
+      { "type": "text", "text": "注文データから、商品 x と商品 y とが同一の注文で購入されやすい傾向を示す関連度 Lxy を、次の式で計算する。\n\nLxy ＝ (Mxy × 全注文数) ÷ (Kx × Ky)\n\nここで、Mxy は商品 x と商品 y とが同一の注文で購入された注文数、Kx は商品 x が購入された注文数、Ky は商品 y が購入された注文数を表す。表の例では、MAB が 2、全注文数が 6、KA が 4、KB が 3 であるので、商品 A と商品 B の関連度 LAB は、(2 × 6) ÷ (4 × 3) ＝ 1.0 である。\n手続 putRelatedItem は、大域変数 orders に格納された注文データを基に、引数で与えられた商品との関連度が最も大きい商品のうちの一つと、その関連度を出力する。プログラムでは、商品は文字列で表し、注文は購入された商品の配列、注文データは注文の配列で表している。注文データには 2 種類以上の商品が含まれるものとする。また、注文データにある商品以外の商品が、引数として与えられることはないものとする。" },
+      {
+        "type": "code",
+        "lines": [
+          "// 注文データ（ここでは表の例を与えている）",
+          "大域: 文字列型配列の配列: orders ← {{\"A\", \"B\", \"D\"}, {\"A\", \"D\"}, {\"A\"},",
+          "                                    {\"A\", \"B\", \"E\"}, {\"B\"}, {\"C\", \"E\"}}",
+          "",
+          "○putRelatedItem(文字列型: item)",
+          "  文字列型の配列: allItems ← ordersに含まれる文字列を",
+          "                             重複なく辞書順に格納した配列",
+          "                             // 表の例では {\"A\", \"B\", \"C\", \"D\", \"E\"}",
+          "",
+          "  文字列型の配列: otherItems ← allItemsの複製から値がitemである",
+          "                               要素を除いた配列",
+          "",
+          "  整数型: i, itemCount ← 0",
+          "  整数型の配列: arrayK ← {otherItemsの要素数個の0}",
+          "  整数型の配列: arrayM ← {otherItemsの要素数個の0}",
+          "  実数型: valueL, maxL ← −∞",
+          "  文字列型の配列: order",
+          "  文字列型: relatedItem",
+          "",
+          "  for (orderにordersの要素を順に代入する)",
+          "    if (orderのいずれかの要素の値がitemの値と等しい)",
+          "      itemCountの値を1増やす",
+          "    endif",
+          "    for (iを1からotherItemsの要素数まで1ずつ増やす)",
+          "      if (orderのいずれかの要素の値がotherItems[i]の値と等しい)",
+          "        if (orderのいずれかの要素の値がitemの値と等しい)",
+          "          ［ a ］の値を1増やす",
+          "        endif",
+          "        ［ b ］の値を1増やす",
+          "      endif",
+          "    endfor",
+          "  endfor",
+          "  for (iを1からotherItemsの要素数まで1ずつ増やす)",
+          "    valueL ← (arrayM[i] × ［ c ］) ÷ (itemCount × arrayK[i])",
+          "                                              /* 実数として計算する */",
+          "    if (valueLがmaxLより大きい)",
+          "      maxL ← valueL",
+          "      relatedItem ← otherItems[i]",
+          "    endif",
+          "  endfor",
+          "  relatedItemの値とmaxLの値をこの順にコンマ区切りで出力する"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: arrayK[i]\nb: arrayM[i]\nc: allItemsの要素数" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: arrayK[i]\nb: arrayM[i]\nc: ordersの要素数" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: arrayK[i]\nb: arrayM[i]\nc: otherItemsの要素数" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: arrayM[i]\nb: arrayK[i]\nc: allItemsの要素数" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "a: arrayM[i]\nb: arrayK[i]\nc: ordersの要素数" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "a: arrayM[i]\nb: arrayK[i]\nc: otherItemsの要素数" }] }
+    ],
+    "answer": "オ",
+    "explanation": [
+      { "type": "text", "text": "a は「その注文に otherItems[i] と item の両方が入っている」ときに増やすので、同時に購入された注文数 M を数える arrayM[i] です。b は otherItems[i] が入っていれば必ず増やすので、その商品が購入された注文数 K を数える arrayK[i] です。" },
+      { "type": "text", "text": "c は式の「全注文数」です。注文データ orders は注文の配列なので、全注文数は ordersの要素数（表の例では 6）です。allItems や otherItems の要素数は商品の種類の数で、注文数ではありません。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和6年度 基本情報技術者試験 公開問題 科目B 問5（IPA）（数式の表記を一部改変）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R07-01",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］と［ b ］に入れる正しい答えの組合せを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 function1 が受け取る引数と、関数 function2 が受け取る引数とが同じとき、二つの関数は同じ値を返す。ここで、引数 n と引数 m は正の整数であり、引数 m は引数 n よりも 10 以上大きい数とする。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: function1(整数型: n, 整数型: m)",
+          "  整数型: count ← 0",
+          "  整数型: i",
+          "  for (iをnからmまで1ずつ増やす)",
+          "    if ((i mod 4)が0と等しい)",
+          "      count ← count ＋ 1",
+          "    endif",
+          "  endfor",
+          "  return count",
+          "",
+          "○整数型: function2(整数型: n, 整数型: m)",
+          "  整数型: count ← 0",
+          "  整数型: tempN ← n",
+          "  整数型: i, j",
+          "  for (［ a ］)",
+          "    if ((tempN mod 4)が0と等しい)",
+          "      繰返し処理を終了する",
+          "    endif",
+          "    tempN ← tempN ＋ 1",
+          "  endfor",
+          "",
+          "  for (［ b ］)",
+          "    count ← count ＋ 1",
+          "  endfor",
+          "  return count"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: iを1から2まで1ずつ増やす\nb: jをnから始めてmを超えない範囲でtempNずつ増やす" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: iを1から2まで1ずつ増やす\nb: jをtempNからmまで1ずつ増やす" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: iを1から2まで1ずつ増やす\nb: jをtempNから始めてmを超えない範囲で4ずつ増やす" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: iを1から3まで1ずつ増やす\nb: jをnから始めてmを超えない範囲でtempNずつ増やす" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "a: iを1から3まで1ずつ増やす\nb: jをtempNからmまで1ずつ増やす" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "a: iを1から3まで1ずつ増やす\nb: jをtempNから始めてmを超えない範囲で4ずつ増やす" }] }
+    ],
+    "answer": "カ",
+    "explanation": [
+      { "type": "text", "text": "function1 は n〜m の中の 4 の倍数を数えます。function2 は、まず n 以上で最初の 4 の倍数を tempN に求め、そこから 4 ずつ数えて同じ数を得ようとしています。" },
+      { "type": "text", "text": "n 以上で最初の 4 の倍数は n〜n＋3 のどれかです。n を 4 で割った余りが 1 のとき、n・n＋1・n＋2 の3回調べて外れ、3回目の最後に tempN が n＋3（4 の倍数）になるので、a は 1 から 3 までです（2 までだと n＋2 で止まってしまいます）。b は tempN から 4 ずつ、m を超えない範囲で数えます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和7年度 基本情報技術者試験 公開問題 科目B 問1（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R07-02",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 change は、10 より大きい整数を引数 n で受け取り、1 円玉、5 円玉、10 円玉を使ってちょうど n 円にする組合せの総数を返す。\n例えば、12 円にする組合せは、次のように数えられる。10 円玉を使わない場合には、1 円玉と 5 円玉だけでちょうど 12 円にすることになる。その組合せは、使える 5 円玉の枚数が 0 以上 (12 ÷ 5 の商) 以下なので、(12 ÷ 5 の商) ＋ 1 ＝ 3 通りある。同様に、10 円玉を 1 枚使う場合には、1 円玉と 5 円玉だけでちょうど 2 円にすることになり、その組合せは (2 ÷ 5 の商) ＋ 1 ＝ 1 通りある。10 円玉を 2 枚以上使う組合せはない。よって、1 円玉、5 円玉、10 円玉を使ってちょうど 12 円にする組合せは、3 ＋ 1 ＝ 4 通りである。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: change(整数型: n)",
+          "  整数型: count ← 0",
+          "  整数型: rest ← n",
+          "  while (［　　　］)",
+          "    count ← count ＋ (rest ÷ 5 の商) ＋ 1",
+          "    rest ← rest − 10",
+          "  endwhile",
+          "  return count"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "rest ≧ 0" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "rest ≧ 5" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "rest ≧ 10" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "rest ＞ 0" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "rest ＞ 5" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "rest ＞ 10" }] }
+    ],
+    "answer": "ア",
+    "explanation": [
+      { "type": "text", "text": "rest は「10 円玉を使ったあとに、1 円玉と 5 円玉で払う残りの金額」です。残りが 0 円でも「1 円玉も 5 円玉も使わない」という1通りがあるので、rest が 0 以上の間は数える必要があります。" },
+      { "type": "text", "text": "例えば n ＝ 20 のとき、10 円玉 2 枚でちょうど 20 円（rest ＝ 0）も1通りです。rest ＞ 0 だとこれを数え落とし、rest ≧ 5 だと 12 円の例で 2 円の残り（1通り）を数え落とします。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和7年度 基本情報技術者試験 公開問題 科目B 問2（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R07-03",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］と［ b ］に入れる正しい答えの組合せを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 push は、引数で与えられた整数をスタックに格納する。格納できた場合は true を返し、格納できなかった場合は false を返す。\n関数 pop は、スタックから値を取り出して返す。スタックが空のときは未定義の値を返す。\nスタックを、要素数が 4 である大域の整数型の配列 stack、及び次に値を格納する位置を示す大域の変数 stackPos で表現する。スタックの初期状態を図に示す。\nプログラムでは、配列の領域外を参照してはならないものとする。" },
+      { "type": "text", "text": "図　スタックの初期状態（stackPos は要素番号 3 を指している）" },
+      { "type": "table", "header": ["要素番号", "1", "2", "3", "4"], "rows": [["stack", "4", "3", "（未定義）", "（未定義）"]] },
+      {
+        "type": "code",
+        "lines": [
+          "大域: 整数型: stackPos ← 3",
+          "大域: 整数型の配列: stack ← {4, 3, 未定義の値, 未定義の値}",
+          "",
+          "○論理型: push(整数型: inputData)",
+          "  if (stackPos ≦ stackの要素数)",
+          "    stack[［ a ］] ← inputData",
+          "    stackPos ← stackPos ＋ 1",
+          "    return true",
+          "  else",
+          "    return false",
+          "  endif",
+          "",
+          "○整数型: pop()",
+          "  整数型: popData ← 未定義の値",
+          "  if (stackPos ＞ 1)",
+          "    stackPos ← ［ b ］",
+          "    popData ← stack[stackPos]",
+          "    stack[stackPos] ← 未定義の値",
+          "  endif",
+          "  return popData"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: stackPos\nb: stackPos ＋ 1" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: stackPos\nb: stackPos − 1" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: stackPos − 1\nb: stackPos ＋ 1" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: stackPos − 1\nb: stackPos − 1" }] }
+    ],
+    "answer": "イ",
+    "explanation": [
+      { "type": "text", "text": "stackPos は「次に値を格納する位置」なので、push では stack[stackPos] にそのまま格納し、そのあと stackPos を1つ進めます（a は stackPos）。" },
+      { "type": "text", "text": "pop では、最後に格納した値は stackPos の1つ手前にあります。先に stackPos を1つ戻してから（b は stackPos − 1）、その位置の値を取り出します。初期状態なら stackPos が 2 になり、3 を取り出します。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和7年度 基本情報技術者試験 公開問題 科目B 問3（IPA）（図を表に改変）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R07-04",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 search は、二つの文字型の配列を、それぞれ引数 data 及び key で受け取り、data から、key の要素の並びと同じ並びを全て探し、その先頭の要素番号を全て格納した配列を返す。見つからなければ、要素数 0 の配列を返す。\n関数 search を search({\"a\", \"b\", \"a\", \"b\", \"c\", \"a\", \"b\", \"c\"}, {\"a\", \"b\", \"c\"}) として呼び出すと、/*** β ***/ の行の条件式が真となる回数は［　　　］回である。" },
+      {
+        "type": "code",
+        "lines": [
+          "/* keyは、要素数1以上の配列である */",
+          "○整数型の配列: search(文字型の配列: data, 文字型の配列: key)",
+          "  整数型: i, j, lenData, lenKey",
+          "  整数型の配列: result ← {}  // 要素数0の配列",
+          "",
+          "  lenData ← dataの要素数",
+          "  lenKey ← keyの要素数",
+          "",
+          "  /* (lenData − lenKey ＋ 1) が0以下のときは繰返し処理を実行しない */",
+          "  for (i を 1 から (lenData − lenKey ＋ 1) まで 1 ずつ増やす)",
+          "    for (j を 1 から lenKey まで 1 ずつ増やす)  // α",
+          "      if (data[i ＋ j − 1] が key[j] と等しい)  /*** β ***/",
+          "        if (j が lenKey と等しい)",
+          "          resultの末尾 に iの値 を追加する",
+          "        endif",
+          "      else",
+          "        αの行から始まる繰返し処理を終了する",
+          "      endif",
+          "    endfor",
+          "  endfor",
+          "  return result"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "1" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "2" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "3" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "4" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "5" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "6" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "7" }] },
+      { "label": "ク", "content": [{ "type": "text", "text": "8" }] },
+      { "label": "ケ", "content": [{ "type": "text", "text": "9" }] },
+      { "label": "コ", "content": [{ "type": "text", "text": "10" }] }
+    ],
+    "answer": "ク",
+    "explanation": [
+      { "type": "text", "text": "i は 1〜6（8 − 3 ＋ 1）です。各 i で、data の i 番目からの文字を key と先頭から比べ、一致しなくなったらその i での比較をやめます。" },
+      { "type": "text", "text": "i ＝ 1: a・b は一致、3文字目 a ≠ c で終了 → 真は 2 回。i ＝ 2: b ≠ a → 0 回。i ＝ 3: a・b・c すべて一致 → 3 回。i ＝ 4: b ≠ a、i ＝ 5: c ≠ a → 0 回。i ＝ 6: a・b・c 一致 → 3 回。合計 2 ＋ 3 ＋ 3 ＝ 8 回です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和7年度 基本情報技術者試験 公開問題 科目B 問4（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R07-05",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の記述中の［ a ］と［ b ］に入れる正しい答えの組合せを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "予防接種の病気 X に対する予防効果を調査するために集めたデータの集計結果を基に、病気 X にかかるかどうかが、予防接種の有無に影響されないと仮定した場合の人数を計算する。この人数を理論度数という。表 1 に集計結果の例を示し、表 2 に表 1 を基に計算した理論度数を示す。\n関数 f は、引数 data で受け取った集計結果を基に計算した理論度数を返す。引数と戻り値は二次元配列で、その行が表の行、その列が表の列に対応する。" },
+      { "type": "text", "text": "表 1　集計結果の例（単位　人）" },
+      { "type": "table", "header": ["", "病気 X にかからなかった", "病気 X にかかった"], "rows": [["予防接種を受けた", "82", "6"], ["予防接種を受けていない", "58", "8"]] },
+      { "type": "text", "text": "表 2　表 1 を基に計算した理論度数（単位　人）" },
+      { "type": "table", "header": ["", "病気 X にかからなかった", "病気 X にかかった"], "rows": [["予防接種を受けた", "［ a ］", "（表示していない）"], ["予防接種を受けていない", "（表示していない）", "［ b ］"]] },
+      {
+        "type": "code",
+        "lines": [
+          "○実数型の二次元配列: f(実数型の二次元配列: data)",
+          "  実数型: t ← dataの要素の和",
+          "  整数型: row ← dataの行数",
+          "  整数型: col ← dataの列数",
+          "  実数型の二次元配列: result ← {row行col列の 未定義の値}",
+          "  整数型: r, c",
+          "  for (r を 1 から row まで 1 ずつ増やす)",
+          "    for (c を 1 から col まで 1 ずつ増やす)",
+          "      result[r, c] ← (dataの行番号rの要素の和) ×",
+          "                     (dataの列番号cの要素の和) ÷ t",
+          "    endfor",
+          "  endfor",
+          "  return result"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: 44\nb: 33" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: 58\nb: 8" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: 70\nb: 7" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: 75\nb: 2" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "a: 80\nb: 6" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "a: 80\nb: 8" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "a: 82\nb: 6" }] }
+    ],
+    "answer": "オ",
+    "explanation": [
+      { "type": "text", "text": "全体の和 t は 82 ＋ 6 ＋ 58 ＋ 8 ＝ 154。行の和は 1行目 88、2行目 66、列の和は 1列目 140、2列目 14 です。" },
+      { "type": "text", "text": "a は 1行1列なので 88 × 140 ÷ 154 ＝ 80、b は 2行2列なので 66 × 14 ÷ 154 ＝ 6 です。プログラムの式に表の数値を当てはめて計算するだけで求まります。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和7年度 基本情報技術者試験 公開問題 科目B 問5（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R08-01",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "次のプログラムは、整数型の配列 data の末尾の要素の値を先頭の要素に移動する。この際、末尾以外の各要素の値は、一つずつ後ろの要素に移動する。" },
+      {
+        "type": "code",
+        "lines": [
+          "整数型の配列: data ← {1, 2, 3, 4, 5, 6, 7, 8, 9}",
+          "整数型: top, i",
+          "整数型: len ← dataの要素数",
+          "top ← data[len]",
+          "for (i を ［　　　］)",
+          "  data[i] ← data[i − 1]",
+          "endfor",
+          "data[1] ← top"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "2 から len − 1 まで 1 ずつ増やす" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "2 から len まで 1 ずつ増やす" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "len − 1 から 2 まで 1 ずつ減らす" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "len から 2 まで 1 ずつ減らす" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "data[i] ← data[i − 1] で1つ後ろへずらすとき、前から順に行うと、data[2] ← data[1] のあと data[3] ← data[2] で、すでに上書きされた値（1）がコピーされ、全部 1 になってしまいます。" },
+      { "type": "text", "text": "後ろから len、len − 1、…、2 の順にずらせば、上書きされる前の値を移せます。末尾の値は最初に top に退避してあるので、最後に data[1] に入れます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和8年度 基本情報技術者試験 公開問題 科目B 問1（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R08-02",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。" },
+      { "type": "text", "text": "関数 complement は、引数として渡された 8 ビット型の値 x について、x に加算すると 00000000 になる値を返す。8 ビット型の加算は、値を符号なし 2 進数とみなしたときの加算とし、桁あふれが発生したときのあふれた桁は無視する。演算子 ∧、∨、▽ は、それぞれビット単位の論理積、論理和、排他的論理和を表す。" },
+      {
+        "type": "code",
+        "lines": [
+          "○8ビット型: complement(8ビット型: x)",
+          "  8ビット型: y",
+          "  y ← ［　　　］",
+          "  y ← y ＋ 00000001",
+          "  return y"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "x ∧ 01111111" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "x ∧ 11111111" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "x ∨ 01111111" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "x ∨ 11111111" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "x ▽ 01111111" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "x ▽ 11111111" }] }
+    ],
+    "answer": "カ",
+    "explanation": [
+      { "type": "text", "text": "x に足すと 00000000 になる値は、2 の補数（全ビットを反転して 1 を足したもの）です。x と反転したものを足すと 11111111 になり、さらに 1 を足すと桁があふれて 00000000 になるからです。" },
+      { "type": "text", "text": "全ビットの反転は、11111111 との排他的論理和で作れます（1 との XOR は 0 と 1 を入れ替える）。よって x ▽ 11111111 です。x ∧ 11111111 は x そのまま、x ∨ 11111111 は常に 11111111 になります。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和8年度 基本情報技術者試験 公開問題 科目B 問2（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R08-03",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［　　　］に入れる正しい答えを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "関数 func1 に与える引数と、関数 func2 に与える引数とが同じとき、二つの関数は同じ値を返す。プログラムでは、配列の領域外を参照してはならないものとする。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: func1(整数型: n)",
+          "  if (nが2以下)",
+          "    return 1",
+          "  endif",
+          "  return 2 × func1(n − 2) ＋ func1(n − 1)",
+          "",
+          "○整数型: func2(整数型: n)",
+          "  整数型の配列: data ← {1, 1, 1}",
+          "  整数型: i",
+          "",
+          "  /* nが3より小さいときは繰返し処理を実行しない */",
+          "  for (iを3からnまで1ずつ増やす)",
+          "    data[1] ← data[2]",
+          "    data[2] ← data[3]",
+          "    data[3] ← ［　　　］",
+          "  endfor",
+          "  return data[3]"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "2 × data[1] ＋ data[2]" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "2 × data[2] ＋ data[1]" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "2 × data[i − 1] ＋ data[i − 2]" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "2 × data[i − 2] ＋ data[i − 1]" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "data[3] ＋ 2 × data[1] ＋ data[2]" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "data[3] ＋ 2 × data[2] ＋ data[1]" }] },
+      { "label": "キ", "content": [{ "type": "text", "text": "data[3] ＋ 2 × data[i − 1] ＋ data[i − 2]" }] },
+      { "label": "ク", "content": [{ "type": "text", "text": "data[3] ＋ 2 × data[i − 2] ＋ data[i − 1]" }] }
+    ],
+    "answer": "ア",
+    "explanation": [
+      { "type": "text", "text": "func1(n) ＝ 2 × func1(n − 2) ＋ func1(n − 1) を、再帰を使わずに前から順に計算するのが func2 です。data には直近の値が並んでいて、ずらしたあとの data[1] が func1(i − 2)、data[2] が func1(i − 1) にあたります。" },
+      { "type": "text", "text": "よって data[3] ← 2 × data[1] ＋ data[2] です。data[i − 1] などは、i が 5 以上になると要素数 3 の配列の領域外を参照してしまいます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和8年度 基本情報技術者試験 公開問題 科目B 問3（IPA）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R08-04",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］と［ b ］に入れる正しい答えの組合せを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "単方向リストを、配列 dataList と配列 pointerList の二つの配列で表現する。dataList にリストの要素の値を格納し、pointerList にリストの次の要素に対応する dataList の要素番号を格納する。単方向リストの先頭は、dataList[1] 及び pointerList[1] の組みである。単方向リストの末尾に対応する pointerList の要素は未定義である。dataList のうち単方向リストの要素の値を格納していない要素と、対応する pointerList の要素は未定義である。\nプログラムが扱う dataList 及び pointerList の内容を図 1 に示す。先頭の次の要素の要素番号は、pointerList[1] に格納された 3 であり、値は dataList[3] に格納された 20 である。その次の要素の要素番号は pointerList[3] に格納された 2 であり、値は dataList[2] に格納された 30 である。" },
+      { "type": "text", "text": "図 1　dataList 及び pointerList の内容" },
+      { "type": "table", "header": ["要素番号", "1", "2", "3", "4", "5"], "rows": [["dataList", "10", "30", "20", "40", "（未定義）"], ["pointerList", "3", "4", "2", "（未定義）", "（未定義）"]] },
+      { "type": "text", "text": "関数 orderList は、図 1 の dataList 及び pointerList で表現した単方向リストの値を、単方向リストの先頭からたどって順番に格納した配列を返す。関数 orderList が返す配列を図 2 に示す。" },
+      { "type": "text", "text": "図 2　関数 orderList が返す配列" },
+      { "type": "table", "header": ["要素番号", "1", "2", "3", "4"], "rows": [["値", "10", "20", "30", "40"]] },
+      {
+        "type": "code",
+        "lines": [
+          "大域: 整数型の配列: dataList ← {10, 30, 20, 40, 未定義の値}",
+          "大域: 整数型の配列: pointerList ← {3, 4, 2, 未定義の値, 未定義の値}",
+          "",
+          "○整数型の配列: orderList()",
+          "  整数型: i, p ← 1",
+          "  整数型の配列: linearList ← {}  // 要素数0の配列",
+          "  for (i を 1 から dataListの要素数 まで 1 ずつ増やす)",
+          "    linearListの末尾 に dataList[p]の値 を追加する",
+          "    if (［ a ］ が 未定義)",
+          "      繰返し処理を終了する",
+          "    endif",
+          "    p ← ［ b ］",
+          "  endfor",
+          "  return linearList"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: dataList[p]\nb: i" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: dataList[p]\nb: pointerList[p]" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: pointerList[p]\nb: i" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: pointerList[p]\nb: pointerList[p]" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "次の要素の位置は pointerList[p] に入っているので、p ← pointerList[p] で次の要素へ進みます（b）。p を i にすると、リストの順ではなく配列の順にたどってしまいます。" },
+      { "type": "text", "text": "リストの末尾では「次の要素」がないので pointerList[p] が未定義になります。そこで繰返しを終えるので、a も pointerList[p] です。たどる順は 1 → 3 → 2 → 4 で、10, 20, 30, 40 が得られます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和8年度 基本情報技術者試験 公開問題 科目B 問4（IPA）（図を表に改変）" },
+    "verified": true
+  },
+  {
+    "id": "B-IPA-R08-05",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次のプログラム中の［ a ］と［ b ］に入れる正しい答えの組合せを、解答群の中から選べ。ここで、配列の要素番号は 1 から始まる。" },
+      { "type": "text", "text": "一つの要素だけが 1 で他の要素が 0 であるような整数型の配列による表現を、本問では One-Hot 表現という。関数 oneHotEncoding は、図のように、色の名前が格納されている要素数 1 以上の文字列型の配列を引数として受け取り、配列に含まれる色の名前（図の例では 3 種類）に基づいて、各要素を One-Hot 表現に変換し、整数型配列の配列に格納して返す。関数 oneHotEncoding における変換の例を図に示す。" },
+      { "type": "text", "text": "図　関数 oneHotEncoding における変換の例\n引数の例: {\"Red\", \"Green\", \"Blue\", \"Red\"}\n　↓\n\"Red\" の One-Hot 表現: {1, 0, 0}\n\"Green\" の One-Hot 表現: {0, 1, 0}\n\"Blue\" の One-Hot 表現: {0, 0, 1}\n　↓\n引数の例に対応する戻り値: {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}, {1, 0, 0}}" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型配列の配列: oneHotEncoding(文字列型の配列: colors)",
+          "  整数型: i, j, k",
+          "  文字列型の配列: colorVector ← {}  // 要素数0の配列",
+          "  整数型の配列: tempVector",
+          "  整数型配列の配列: oneHotVector ← {}  // 要素数0の配列",
+          "",
+          "  /* 名前一覧の作成 */",
+          "  for (i を 1 から colorsの要素数 まで 1 ずつ増やす)",
+          "    if (colorVector の要素のいずれにも colors[i]の値 が格納されていない)",
+          "      colorVectorの末尾 に ［ a ］ を追加する",
+          "    endif",
+          "  endfor",
+          "",
+          "  /* One-Hot表現への変換 */",
+          "  for (j を 1 から colorsの要素数 まで 1 ずつ増やす)",
+          "    tempVector ← {}  // 要素数0の配列",
+          "    for (k を 1 から colorVectorの要素数 まで 1 ずつ増やす)",
+          "      if (［ b ］)",
+          "        tempVectorの末尾 に 1 を追加する",
+          "      else",
+          "        tempVectorの末尾 に 0 を追加する",
+          "      endif",
+          "    endfor",
+          "    oneHotVectorの末尾 に tempVector を追加する",
+          "  endfor",
+          "  return oneHotVector"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: colors[i]の値\nb: colors の要素のいずれかに colorVector[k]の値 が格納されている" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: colors[i]の値\nb: colors[j] が colorVector[k] と等しい" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: 未定義の値\nb: colors の要素のいずれかに colorVector[k]の値 が格納されている" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: 未定義の値\nb: colors[j] が colorVector[k] と等しい" }] }
+    ],
+    "answer": "イ",
+    "explanation": [
+      { "type": "text", "text": "前半では、まだ一覧にない色の名前を colorVector に追加して、重複のない名前一覧（例では Red, Green, Blue）を作ります。追加するのは名前そのものなので a は colors[i]の値 です。" },
+      { "type": "text", "text": "後半では、j 番目の色について、一覧の k 番目の名前と同じ位置だけを 1、それ以外を 0 にします。よって b は colors[j] が colorVector[k] と等しい です。アの条件は一覧のどの名前でも常に真になり、全部 1 になってしまいます。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "ipa", "label": "令和8年度 基本情報技術者試験 公開問題 科目B 問5（IPA）（図を文章に改変）" },
+    "verified": true
   }
 ]
