@@ -17,7 +17,20 @@ export function emptyStudyData(): StudyData {
     records: [],
     review: [],
     inProgress: null,
-    settings: { timerEnabled: true },
+    settings: { timerEnabled: true, effectsEnabled: true },
+  };
+}
+
+/** 後から追加した設定項目がない古いデータに、初期値を補う */
+function withDefaultSettings(data: StudyData): StudyData {
+  const defaults = emptyStudyData().settings;
+  const saved = data.settings as Partial<StudyData['settings']>;
+  return {
+    ...data,
+    settings: {
+      timerEnabled: saved.timerEnabled ?? defaults.timerEnabled,
+      effectsEnabled: typeof saved.effectsEnabled === 'boolean' ? saved.effectsEnabled : defaults.effectsEnabled,
+    },
   };
 }
 
@@ -41,7 +54,7 @@ export function loadStudyData(storage: KeyValueStorage): StudyData {
   if (text === null) return emptyStudyData();
   try {
     const parsed: unknown = JSON.parse(text);
-    if (isStudyData(parsed)) return parsed;
+    if (isStudyData(parsed)) return withDefaultSettings(parsed);
   } catch {
     // 下で退避する
   }

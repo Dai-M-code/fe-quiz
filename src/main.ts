@@ -1,6 +1,8 @@
 // アプリの起動と画面の切り替え
 import './styles/main.css';
+import './styles/effects.css';
 import { loadQuestionBank } from './data/loader.ts';
+import { currentStreak, isSpeedAnswer } from './domain/effects.ts';
 import { isCorrect } from './domain/judge.ts';
 import { updateReview } from './domain/review.ts';
 import { selectNextQuestion } from './domain/selector.ts';
@@ -9,6 +11,8 @@ import type { AnswerRecord, InProgress, Mode, Question, StudyData, Subject } fro
 import { clearRecords, loadStudyData, saveStudyData } from './storage/store.ts';
 import type { KeyValueStorage } from './storage/store.ts';
 import type { Screen } from './ui/dom.ts';
+import { celebrate } from './ui/effects/celebrate.ts';
+import type { Celebration } from './ui/effects/celebrate.ts';
 import { homeScreen } from './ui/screens/home.ts';
 import { messageScreen } from './ui/screens/message.ts';
 import { questionScreen } from './ui/screens/question.ts';
@@ -34,6 +38,8 @@ const bank = loadQuestionBank();
 const storage = openStorage();
 let data: StudyData = loadStudyData(storage);
 let current: Screen | null = null;
+/** 表示中の正解の演出（画面を切り替えたら消す） */
+let celebration: Celebration | null = null;
 /** 直前に出題した問題（同じ問題を続けて出さないため） */
 let lastQuestionId: string | null = data.records.at(-1)?.questionId ?? null;
 
@@ -42,6 +48,8 @@ function persist(): void {
 }
 
 function show(screen: Screen): void {
+  celebration?.dispose();
+  celebration = null;
   current?.dispose?.();
   current = screen;
   app.replaceChildren(screen.el);
@@ -113,14 +121,17 @@ function nextQuestion(mode: Mode, subject?: Subject): void {
 
 function showQuestion(question: Question, progress: InProgress, subject?: Subject): void {
   const config = bank.configs[question.subject];
+  const timeLimitMs = data.settings.timerEnabled ? config.timeLimitSec * 1000 : null;
+  const effects = data.settings.effectsEnabled;
   show(
     questionScreen({
       question,
       config,
       mode: progress.mode,
-      timeLimitMs: data.settings.timerEnabled ? config.timeLimitSec * 1000 : null,
+      timeLimitMs,
       initialElapsedMs: progress.elapsedMs,
       initialSelected: progress.selected,
+      effects,
       onProgress: (elapsedMs, selected) => {
         data = { ...data, inProgress: { ...progress, elapsedMs, selected } };
         persist();
@@ -149,10 +160,18 @@ function showQuestion(question: Question, progress: InProgress, subject?: Subjec
           resultScreen({
             question,
             record,
+            effects,
             onNext: () => nextQuestion(progress.mode, subject ?? question.subject),
             onHome: goHome,
           }),
         );
+        // 正解したら派手に盛り上げる（specs/002-quiz-effects US2）
+        if (effects && correct) {
+          celebration = celebrate({
+            streak: currentStreak(data.records),
+            speed: isSpeedAnswer(record.elapsedMs, timeLimitMs),
+          });
+        }
       },
       onHome: goHome,
     }),

@@ -36,7 +36,7 @@ function sampleData(): StudyData {
     ],
     review: [{ questionId: 'A-002', streak: 0 }],
     inProgress: { questionId: 'A-003', mode: 'normal', elapsedMs: 1000, selected: null },
-    settings: { timerEnabled: false },
+    settings: { timerEnabled: false, effectsEnabled: false },
   };
 }
 
@@ -73,6 +73,12 @@ describe('学習データの保存と読み込み', () => {
     expect(storage.map.get(BROKEN_KEY)).toBe(value);
   });
 
+  it('演出の設定がない古いデータは、演出「オン」として読み込む', () => {
+    const old = { ...sampleData(), settings: { timerEnabled: false } };
+    const storage = memoryStorage({ [STORAGE_KEY]: JSON.stringify(old) });
+    expect(loadStudyData(storage).settings).toEqual({ timerEnabled: false, effectsEnabled: true });
+  });
+
   it('records が配列でない値は壊れているとみなす', () => {
     const value = JSON.stringify({ ...sampleData(), records: 'x' });
     const storage = memoryStorage({ [STORAGE_KEY]: value });
@@ -96,6 +102,6 @@ describe('学習記録の消去', () => {
     expect(cleared.records).toEqual([]);
     expect(cleared.review).toEqual([]);
     expect(cleared.inProgress).toBeNull();
-    expect(cleared.settings).toEqual({ timerEnabled: false });
+    expect(cleared.settings).toEqual({ timerEnabled: false, effectsEnabled: false });
   });
 });

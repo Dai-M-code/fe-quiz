@@ -94,6 +94,8 @@ export interface InProgress {
 
 export interface Settings {
   timerEnabled: boolean;
+  /** 焦らし演出・正解の演出の オン/オフ（specs/002-quiz-effects） */
+  effectsEnabled: boolean;
 }
 
 /** 端末内に保存する学習データ全体（contracts/storage.md） */

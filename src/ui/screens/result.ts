@@ -8,17 +8,20 @@ import type { Screen } from '../dom.ts';
 export interface ResultProps {
   question: Question;
   record: AnswerRecord;
+  /** 不正解・時間切れのときに結果の表示を揺らすか（specs/002-quiz-effects） */
+  effects: boolean;
   onNext(): void;
   onHome(): void;
 }
 
-export function resultScreen({ question, record, onNext, onHome }: ResultProps): Screen {
+export function resultScreen({ question, record, effects, onNext, onHome }: ResultProps): Screen {
   // 正誤は色だけでなく、記号と文字でも示す
+  const shake = effects ? ' shake' : '';
   const verdict = record.timedOut
-    ? h('div', { class: 'verdict wrong', role: 'status' }, '⏱ 時間切れ')
+    ? h('div', { class: `verdict wrong${shake}`, role: 'status' }, '⏱ 時間切れ')
     : record.correct
       ? h('div', { class: 'verdict correct', role: 'status' }, '○ 正解')
-      : h('div', { class: 'verdict wrong', role: 'status' }, '× 不正解');
+      : h('div', { class: `verdict wrong${shake}`, role: 'status' }, '× 不正解');
 
   const correctChoice = question.choices.find((c) => c.label === question.answer);
 

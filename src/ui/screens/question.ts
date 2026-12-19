@@ -6,6 +6,8 @@ import { createChoiceList } from '../components/choice-list.ts';
 import { createTimerView } from '../components/timer-view.ts';
 import { h } from '../dom.ts';
 import type { Screen } from '../dom.ts';
+import { createPressure } from '../effects/pressure.ts';
+import type { Pressure } from '../effects/pressure.ts';
 
 export interface QuestionProps {
   question: Question;
@@ -16,6 +18,8 @@ export interface QuestionProps {
   /** それまでに経過していた時間（続きから解くとき） */
   initialElapsedMs: number;
   initialSelected: string | null;
+  /** 焦らし演出を出すか（specs/002-quiz-effects） */
+  effects: boolean;
   /** 選択や一時停止のたびに呼ばれる（続きから解けるように保存する） */
   onProgress(elapsedMs: number, selected: string | null): void;
   /** 回答を確定したとき・時間切れになったときに1回だけ呼ばれる */
@@ -32,6 +36,9 @@ export function questionScreen(props: QuestionProps): Screen {
   let finished = false;
 
   const timerView = createTimerView();
+  // 制限時間ありで演出オンのときだけ焦らす
+  const pressure: Pressure | null =
+    props.effects && props.timeLimitMs !== null ? createPressure(props.timeLimitMs, timerView.el) : null;
 
   const answerButton = h(
     'button',
@@ -49,6 +56,7 @@ export function questionScreen(props: QuestionProps): Screen {
     if (finished) return;
     finished = true;
     timer.pause(now());
+    pressure?.dispose();
     choiceList.disable();
     answerButton.disabled = true;
     props.onFinish(result);
@@ -72,7 +80,10 @@ export function questionScreen(props: QuestionProps): Screen {
   const tick = () => {
     if (finished) return;
     const remaining = timer.remaining(now());
-    if (remaining !== null) timerView.update(remaining);
+    if (remaining !== null) {
+      timerView.update(remaining);
+      pressure?.update(remaining);
+    }
     if (timer.isTimedOut(now())) timeout();
   };
 
@@ -118,6 +129,7 @@ export function questionScreen(props: QuestionProps): Screen {
     el,
     dispose() {
       window.clearInterval(interval);
+      pressure?.dispose();
       document.removeEventListener('visibilitychange', onVisibilityChange);
       window.removeEventListener('pagehide', onPageHide);
     },

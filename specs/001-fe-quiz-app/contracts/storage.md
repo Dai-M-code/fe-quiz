@@ -27,9 +27,11 @@
     { "questionId": "A-SAMPLE-002", "streak": 0 }
   ],
   "inProgress": null,
-  "settings": { "timerEnabled": true }
+  "settings": { "timerEnabled": true, "effectsEnabled": true }
 }
 ```
+
+`settings.effectsEnabled` は 002-quiz-effects で追加した項目。これがない古いデータは `true` として読み込む。
 
 ## 約束ごと
 
