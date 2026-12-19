@@ -1,0 +1,597 @@
+[
+  {
+    "id": "A-ORG-001",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "2進数 1011 を10進数で表したものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "9" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "10" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "11" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "13" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "各桁の重みは左から 8・4・2・1 です。\n1011 = 1×8 + 0×4 + 1×2 + 1×1 = 11 となります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-002",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "10進数 0.625 を2進数で表したものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "0.011" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "0.101" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "0.110" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "0.111" }] }
+    ],
+    "answer": "イ",
+    "explanation": [{ "type": "text", "text": "小数点以下の各桁の重みは 0.5・0.25・0.125 です。\n0.625 = 0.5 + 0.125 なので、2進数では 0.101 になります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-003",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "負の数を2の補数で表す8ビットの表現で、10進数の −1 を表したものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "00000001" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "10000001" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "11111110" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "11111111" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "2の補数は「全ビットを反転して1を足す」ことで求めます。\n+1 = 00000001 → 反転 11111110 → +1 で 11111111 になります。\nイは符号と絶対値による表現、ウは1の補数による表現です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-004",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "16進数 2A を10進数で表したものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "26" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "32" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "42" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "52" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "16進数の A は10進数の 10 です。\n2A = 2×16 + 10 = 42 となります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-005",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "論理式 A・(A＋B) と常に等しいものはどれか。ここで、・は論理積、＋は論理和を表す。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "A" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "B" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "A・B" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "A＋B" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "吸収則により A・(A＋B) = A です。\nA が 1 のとき A＋B は必ず 1 なので結果は 1、A が 0 のとき論理積は必ず 0 になり、結果は常に A と一致します。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-006",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "空のスタックに対して、次の操作を順に行った。取り出されたデータを順に並べたものはどれか。\n\npush 1 → push 2 → pop → push 3 → pop → pop" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "1, 2, 3" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "2, 3, 1" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "3, 2, 1" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "2, 1, 3" }] }
+    ],
+    "answer": "イ",
+    "explanation": [{ "type": "text", "text": "スタックは最後に入れたデータを最初に取り出す（後入れ先出し、LIFO）構造です。\n1・2 を入れて pop → 2、3 を入れて pop → 3、最後に pop → 1 の順に取り出されます。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-007",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "最初に格納したデータを最初に取り出す（先入れ先出し）データ構造はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "スタック" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "2分木" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "ハッシュ表" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "キュー" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "キュー（待ち行列）は先入れ先出し（FIFO）のデータ構造です。\nスタックは後入れ先出し（LIFO）で、2分木・ハッシュ表は取り出す順序を決める構造ではありません。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-008",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "昇順に整列された1,000個のデータから、2分探索法で目的のデータを探す。最大の比較回数として最も近いものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "10" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "100" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "500" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "1,000" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "2分探索法は1回の比較で探す範囲が半分になります。\n2の10乗 = 1,024 ≧ 1,000 なので、最大でも約10回の比較で見つかります（最大比較回数は ⌊log₂N⌋＋1）。\n1,000 回近く比較するのは線形探索法の最悪の場合です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-009",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "稼働率 0.9 の装置2台を直列に接続したシステムの稼働率はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "0.81" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "0.90" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "0.95" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "0.99" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "直列のシステムは、すべての装置が動いているときだけ稼働します。\n稼働率 = 0.9 × 0.9 = 0.81 です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-010",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "稼働率 0.9 の装置2台を並列に接続し、少なくとも1台が動いていれば稼働するシステムの稼働率はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "0.81" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "0.90" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "0.95" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "0.99" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "並列のシステムが止まるのは、2台とも止まっているときだけです。\n稼働率 = 1 − (1 − 0.9) × (1 − 0.9) = 1 − 0.01 = 0.99 です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-011",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "MTBF が 450 時間、MTTR が 50 時間のシステムの稼働率はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "0.80" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "0.85" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "0.90" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "0.95" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "稼働率 = MTBF ÷ (MTBF ＋ MTTR) です。\n450 ÷ (450 ＋ 50) = 450 ÷ 500 = 0.90 となります。\nMTBF は平均故障間隔、MTTR は平均修理時間です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-012",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "キャッシュメモリのアクセス時間が 10 ナノ秒、主記憶のアクセス時間が 60 ナノ秒、キャッシュメモリのヒット率が 90% のとき、平均アクセス時間は何ナノ秒か。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "15" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "20" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "35" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "60" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "平均アクセス時間 = キャッシュのアクセス時間 × ヒット率 ＋ 主記憶のアクセス時間 × (1 − ヒット率) です。\n10 × 0.9 ＋ 60 × 0.1 = 9 ＋ 6 = 15 ナノ秒となります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-013",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "関係データベースにおいて、表の行を一意に識別するために使う列（または列の組合せ）はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "外部キー" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "インデックス" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "ビュー" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "主キー" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "主キーは表の行を一意に識別する列で、値の重複と空値（NULL）は許されません。\n外部キーは他の表の主キーを参照する列、インデックスは検索を速くする仕組み、ビューは表から作る仮想的な表です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-014",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "SQL の SELECT 文で、検索結果から重複する行を取り除くために指定するものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "DISTINCT" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "GROUP BY" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "ORDER BY" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "UNIQUE" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "SELECT DISTINCT 列名 FROM 表名 と書くと、重複した行が1行にまとめられます。\nGROUP BY はグループごとの集計、ORDER BY は並べ替えに使います。UNIQUE は表を定義するときに値の重複を禁止する制約です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-015",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "トランザクションの ACID 特性のうち、「トランザクションの処理は、すべて実行されるか、まったく実行されないかのどちらかである」という性質はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "一貫性（Consistency）" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "独立性（Isolation）" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "原子性（Atomicity）" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "耐久性（Durability）" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "原子性は、処理が途中で失敗したら全体を取り消し、中途半端な状態を残さない性質です。\n一貫性はデータに矛盾がないこと、独立性は同時に実行しても互いに影響しないこと、耐久性は完了した結果が障害でも失われないことです。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-016",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "IP アドレスから、通信相手の MAC アドレスを求めるために使われるプロトコルはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "ARP" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "DHCP" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "DNS" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "NTP" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "ARP（Address Resolution Protocol）は IP アドレスから MAC アドレスを求めます。\nDHCP は IP アドレスなどの自動割当て、DNS はドメイン名と IP アドレスの対応付け、NTP は時刻合わせに使います。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-017",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "IPv4 のネットワークで、サブネットマスクが 255.255.255.0 のとき、1つのサブネットに割り当てられるホストアドレスの最大数はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "126" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "254" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "256" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "512" }] }
+    ],
+    "answer": "イ",
+    "explanation": [{ "type": "text", "text": "ホスト部は 8 ビットなので 2の8乗 = 256 通りです。\nそのうち、ホスト部がすべて 0（ネットワークアドレス）とすべて 1（ブロードキャストアドレス）の2つは割り当てられないため、256 − 2 = 254 となります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-018",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "HTTPS の通信で、標準として使われる TCP のポート番号はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "21" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "25" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "80" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "443" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "HTTPS は 443 番を使います。\n21 番は FTP（制御用）、25 番は SMTP、80 番は HTTP の標準のポート番号です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-019",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "電子メールを送信するとき（メールソフトからメールサーバへ、メールサーバ間で転送するとき）に使われるプロトコルはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "IMAP" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "POP3" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "SMTP" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "SNMP" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "SMTP はメールの送信・転送に使うプロトコルです。\nIMAP と POP3 はメールサーバからメールを受信するとき、SNMP はネットワーク機器の監視・管理に使います。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-020",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "公開鍵暗号方式を使って、A さんが B さんだけに読める暗号文を送りたい。A さんが暗号化に使う鍵はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "A さんの公開鍵" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "A さんの秘密鍵" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "B さんの公開鍵" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "B さんの秘密鍵" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "受信者（B さん）の公開鍵で暗号化すると、対になる B さんの秘密鍵を持つ B さんだけが復号できます。\nB さんの秘密鍵は B さんしか持っていないので、A さんは使えません。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-021",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "デジタル署名付きのメッセージを受け取った受信者が、署名を検証するために使う鍵はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "送信者の公開鍵" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "送信者の秘密鍵" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "受信者の公開鍵" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "受信者の秘密鍵" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "デジタル署名は、送信者が自分の秘密鍵で作成し、受信者は送信者の公開鍵で検証します。\n検証できれば「送信者本人が作成したこと」と「途中で改ざんされていないこと」を確認できます。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-022",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "Web アプリケーションに対する SQL インジェクション攻撃の対策として、最も適切なものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "画面に出力する文字列を HTML エスケープする。" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "プレースホルダ（バインド機構）を使って SQL 文を組み立てる。" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "データベースに保存するパスワードをハッシュ化する。" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "セッション ID を推測が困難な値にする。" }] }
+    ],
+    "answer": "イ",
+    "explanation": [{ "type": "text", "text": "プレースホルダを使うと、入力値が SQL 文の一部として解釈されなくなるため、SQL インジェクションを防げます。\nアはクロスサイトスクリプティング、エはセッションハイジャックへの対策です。ウはパスワードが漏えいしたときの被害を減らす対策です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-023",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "情報セキュリティの要素のうち、「許可された利用者が、必要なときに情報や関連する資産にアクセスできること」を表すものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "可用性" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "完全性" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "機密性" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "真正性" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "可用性は「使いたいときに使えること」です。\n完全性は情報が正確で改ざんされていないこと、機密性は許可された人だけがアクセスできること、真正性は利用者や情報が本物であることです。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-024",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "ホワイトボックステストの説明として、適切なものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "プログラムの入力と出力の仕様に着目して、テストケースを設計する。" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "利用者が実際の業務環境でシステムを使い、要求を満たしているか確認する。" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "プログラムを修正したことで、ほかの部分に影響が出ていないか確認する。" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "プログラムの内部構造（命令や分岐）に着目して、テストケースを設計する。" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "ホワイトボックステストは、内部の命令や分岐がどれだけ実行されたか（網羅率）に着目してテストします。\nアはブラックボックステスト、イは受入れテスト（運用テスト）、ウは回帰テスト（リグレッションテスト）の説明です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-025",
+    "subject": "A",
+    "field": "テクノロジ系",
+    "body": [{ "type": "text", "text": "アジャイル開発の手法であるスクラムにおける「スプリント」の説明として、適切なものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "1か月以内の決められた期間で区切って繰り返す、開発の単位" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "製品に必要な機能や要求を、優先順位を付けて並べた一覧" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "開発チームが毎日行う、15分程度の短い打合せ" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "スクラムがうまく進むように、チームを支援する役割" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "スプリントは1か月以内の固定した期間で、その中で計画・開発・レビュー・振り返りを行い、これを繰り返します。\nイはプロダクトバックログ、ウはデイリースクラム、エはスクラムマスターの説明です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-026",
+    "subject": "A",
+    "field": "マネジメント系",
+    "body": [{ "type": "text", "text": "プロジェクトマネジメントにおける WBS の説明として、適切なものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "プロジェクトの作業を、管理しやすい大きさまで階層的に分解したもの" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "作業ごとの予定と実績を、横棒の長さで表したもの" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "作業の順序関係を、矢印（矢線）と結合点で表したもの" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "問題とその原因の関係を、魚の骨のような形で整理したもの" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "WBS（Work Breakdown Structure）は、作業を階層的に細かく分解して、漏れなく把握するための図です。\nイはガントチャート、ウはアローダイアグラム、エは特性要因図の説明です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-027",
+    "subject": "A",
+    "field": "マネジメント系",
+    "body": [{ "type": "text", "text": "10人で作業すると6か月かかる開発を、15人で行うと何か月かかるか。ここで、1人当たりの生産性は人数にかかわらず一定とする。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "3" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "4" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "5" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "9" }] }
+    ],
+    "answer": "イ",
+    "explanation": [{ "type": "text", "text": "全体の工数は 10人 × 6か月 = 60人月です。\n15人で行うと 60人月 ÷ 15人 = 4か月となります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-028",
+    "subject": "A",
+    "field": "マネジメント系",
+    "body": [{ "type": "text", "text": "IT サービスマネジメントにおける、インシデント管理の主な目的はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "インシデントの根本原因を突き止め、再発を防止する。" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "中断したサービスを、できるだけ早く通常の状態に回復させる。" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "サービスに対する変更を、安全かつ確実に実施する。" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "サービスを構成する機器やソフトウェアの情報を、正確に維持する。" }] }
+    ],
+    "answer": "イ",
+    "explanation": [{ "type": "text", "text": "インシデント管理は、原因の究明よりもサービスの迅速な回復を優先します。\nアは問題管理、ウは変更管理、エは構成管理の目的です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-029",
+    "subject": "A",
+    "field": "マネジメント系",
+    "body": [{ "type": "text", "text": "システム監査を行うシステム監査人に求められる要件として、最も重要なものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "監査の対象となる業務を担当していること" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "監査の対象となる情報システム部門の責任者であること" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "監査の対象から独立した立場にあること" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "監査の対象となるシステムを開発した経験があること" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "システム監査人は、客観的に評価するため、監査対象から独立した立場でなければなりません（外観上の独立性・精神上の独立性）。\n監査対象の担当者や責任者では、自分の仕事を自分で評価することになり、客観性が保てません。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-030",
+    "subject": "A",
+    "field": "マネジメント系",
+    "body": [{ "type": "text", "text": "SLA（Service Level Agreement）の説明として、適切なものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "サービスの提供に必要な機器を、まとめて購入するための契約" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "サービスの利用者が守るべき、社内の情報セキュリティの規程" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "サービスの障害が起きたときに、利用者が行う作業の手順書" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "サービスの提供者と利用者の間で合意した、サービスの品質の水準" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "SLA は、稼働率や障害時の回復時間など、提供するサービスの品質（サービスレベル）について、提供者と利用者が合意した取り決めです。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-031",
+    "subject": "A",
+    "field": "ストラテジ系",
+    "body": [{ "type": "text", "text": "固定費が 200 万円、変動費率が 0.6 の製品の損益分岐点売上高は何万円か。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "300" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "333" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "500" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "800" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "損益分岐点売上高 = 固定費 ÷ (1 − 変動費率) です。\n200 ÷ (1 − 0.6) = 200 ÷ 0.4 = 500 万円となります。\n売上高が 500 万円のとき、変動費は 300 万円で、固定費 200 万円と合わせて費用がちょうど 500 万円になります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-032",
+    "subject": "A",
+    "field": "ストラテジ系",
+    "body": [{ "type": "text", "text": "企業の内部環境を「強み」と「弱み」、外部環境を「機会」と「脅威」に分けて分析する手法はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "PPM" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "バリューチェーン分析" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "3C 分析" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "SWOT 分析" }] }
+    ],
+    "answer": "エ",
+    "explanation": [{ "type": "text", "text": "SWOT 分析は Strengths（強み）・Weaknesses（弱み）・Opportunities（機会）・Threats（脅威）の頭文字です。\nPPM は市場成長率と市場占有率で事業を分類する手法、バリューチェーン分析は事業活動を価値を生む活動に分けて分析する手法、3C 分析は顧客・競合・自社の3つの観点で分析する手法です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-033",
+    "subject": "A",
+    "field": "ストラテジ系",
+    "body": [{ "type": "text", "text": "著作権法によって保護されないものはどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "ソースプログラム" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "オブジェクトプログラム" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "プログラムのアルゴリズム（解法）" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "プログラムの利用者マニュアル" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [{ "type": "text", "text": "著作権法では、プログラムを作るためのプログラム言語・規約・解法（アルゴリズム）は保護の対象外とされています。\nソースプログラムとオブジェクトプログラムはプログラムの著作物として、マニュアルは言語の著作物として保護されます。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-034",
+    "subject": "A",
+    "field": "ストラテジ系",
+    "body": [{ "type": "text", "text": "500 万円を投資したシステムによって、1年間で 100 万円の利益が得られた。この1年間の ROI（投資利益率）はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "5%" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "20%" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "50%" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "500%" }] }
+    ],
+    "answer": "イ",
+    "explanation": [{ "type": "text", "text": "ROI = 利益 ÷ 投資額 × 100（%）です。\n100 万円 ÷ 500 万円 × 100 = 20% となります。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "A-ORG-035",
+    "subject": "A",
+    "field": "ストラテジ系",
+    "body": [{ "type": "text", "text": "商品を売上高の大きい順に並べ、売上高の累積比率によって A・B・C のグループに分けて、重点的に管理する商品を決める手法はどれか。" }],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "ABC 分析" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "回帰分析" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "デルファイ法" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "ブレーンストーミング" }] }
+    ],
+    "answer": "ア",
+    "explanation": [{ "type": "text", "text": "ABC 分析は、パレート図を使って重要度の高い A グループを見つけ、重点的に管理する手法です。\n回帰分析は変数間の関係を式で表す統計手法、デルファイ法は専門家へのアンケートを繰り返して意見を集約する手法、ブレーンストーミングは批判をせずに自由にアイデアを出し合う手法です。" }],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  }
+]

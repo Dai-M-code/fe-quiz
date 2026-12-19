@@ -1,0 +1,137 @@
+[
+  {
+    "id": "B-ORG-001",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の関数 calc を calc({3, 4, 7, 8, 10}) として呼び出したとき、戻り値はどれか。ここで、配列の要素番号は 1 から始まる。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: calc(整数型の配列: values)",
+          "  整数型: total ← 0",
+          "  整数型: i",
+          "  for (i を 1 から values の要素数 まで 1 ずつ増やす)",
+          "    if (values[i] が偶数)",
+          "      total ← total + values[i]",
+          "    endif",
+          "  endfor",
+          "  return total"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "10" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "18" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "22" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "29" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "32" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [
+      { "type": "text", "text": "この関数は、配列の要素のうち偶数だけを足し合わせます。\n偶数の要素は 4・8・10 なので、4 ＋ 8 ＋ 10 = 22 です。" },
+      { "type": "table", "header": ["i", "values[i]", "偶数か", "total"], "rows": [["1", "3", "いいえ", "0"], ["2", "4", "はい", "4"], ["3", "7", "いいえ", "4"], ["4", "8", "はい", "12"], ["5", "10", "はい", "22"]] },
+      { "type": "text", "text": "アは奇数の合計、オはすべての要素の合計です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "B-ORG-002",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の関数 findMax は、整数型の配列 data の要素の最大値を返す。プログラム中の a に入れる正しい答えはどれか。ここで、data の要素数は 1 以上であり、配列の要素番号は 1 から始まる。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: findMax(整数型の配列: data)",
+          "  整数型: max ← data[1]",
+          "  整数型: i",
+          "  for (i を 2 から data の要素数 まで 1 ずつ増やす)",
+          "    if (  a  )",
+          "      max ← data[i]",
+          "    endif",
+          "  endfor",
+          "  return max"
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "data[i] ＜ max" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "data[i] ＞ max" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "data[i] ＝ max" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "max ＞ data[1]" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "data[i] ＞ data[1]" }] }
+    ],
+    "answer": "イ",
+    "explanation": [
+      { "type": "text", "text": "max には「これまでに見た要素の最大値」が入っています。今の要素 data[i] がそれより大きいときだけ max を置き換えれば、最後に max は全体の最大値になります。" },
+      { "type": "text", "text": "アでは最小値が求まります。オは比較の相手が常に先頭の要素なので、例えば {1, 5, 3} のとき、最後に 3 ＞ 1 で max が 3 に置き換わってしまい、正しくありません。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "B-ORG-003",
+    "subject": "B",
+    "field": "アルゴリズムとプログラミング",
+    "body": [
+      { "type": "text", "text": "次の関数 countChar は、文字型の配列 s の中に、文字 c と等しい要素がいくつあるかを返す。プログラム中の a と b に入れる正しい答えの組合せはどれか。ここで、配列の要素番号は 1 から始まる。" },
+      {
+        "type": "code",
+        "lines": [
+          "○整数型: countChar(文字型の配列: s, 文字型: c)",
+          "  整数型: n ← 0",
+          "  整数型: i",
+          "  for (i を 1 から s の要素数 まで 1 ずつ増やす)",
+          "    if (s[i] が c と等しい)",
+          "      n ←  a ",
+          "    endif",
+          "  endfor",
+          "  return  b "
+        ]
+      }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "a: i　　　b: i" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "a: i　　　b: n" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "a: n ＋ 1　b: i" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "a: n ＋ 1　b: n" }] },
+      { "label": "オ", "content": [{ "type": "text", "text": "a: n ＋ i　b: i" }] },
+      { "label": "カ", "content": [{ "type": "text", "text": "a: n ＋ i　b: n" }] }
+    ],
+    "answer": "エ",
+    "explanation": [
+      { "type": "text", "text": "n は「c と等しい要素の数」を数える変数です。等しい要素を見つけるたびに 1 増やすので a は n ＋ 1、最後に数えた結果 n を返すので b は n です。" },
+      { "type": "text", "text": "a を i にすると「最後に見つかった位置」になり、b を i にすると for 文が終わったあとの i の値を返すことになり、どちらも個数にはなりません。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  },
+  {
+    "id": "B-ORG-004",
+    "subject": "B",
+    "field": "情報セキュリティ",
+    "body": [
+      { "type": "text", "text": "A 社の従業員 X さんは、取引先を名乗る人物から届いた電子メールの添付ファイルを開いた。その直後から、X さんの PC で見慣れない画面が表示されたり、動作が遅くなったりするようになった。\n\nA 社の情報セキュリティ規程では、マルウェア感染が疑われる場合の対応が定められている。X さんが最初に行う対応として、最も適切なものはどれか。" }
+    ],
+    "choices": [
+      { "label": "ア", "content": [{ "type": "text", "text": "PC を再起動して、症状が消えるかどうか様子を見る。" }] },
+      { "label": "イ", "content": [{ "type": "text", "text": "ウイルス対策ソフトで PC 全体を検査し、検査が終わるまで通常どおり業務を続ける。" }] },
+      { "label": "ウ", "content": [{ "type": "text", "text": "PC をネットワークから切り離し、情報セキュリティの担当部署に報告する。" }] },
+      { "label": "エ", "content": [{ "type": "text", "text": "受け取った電子メールを同じ部署の全員に転送して、注意を呼びかける。" }] }
+    ],
+    "answer": "ウ",
+    "explanation": [
+      { "type": "text", "text": "マルウェア感染が疑われるときは、まず LAN ケーブルを抜く・無線 LAN を切るなどしてネットワークから切り離し、社内の他の PC への感染拡大や情報の外部送信を防ぎます。そのうえで、すぐに担当部署へ報告して指示に従います。" },
+      { "type": "text", "text": "アの再起動は、調査に必要な痕跡が消えるおそれがあります。イは業務を続ける間に被害が広がるおそれがあります。エは、マルウェア付きのメールを広めることになり危険です。" }
+    ],
+    "explanationAuthor": "self",
+    "source": { "type": "original", "label": "自作" },
+    "verified": true
+  }
+]
