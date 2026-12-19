@@ -27,4 +27,4 @@
 ## Phase 5: Polish
 
 - [X] T011 `npm run typecheck`・`npm test`・`npm run validate:data`・`npm run build` が成功することを確認する
-- [ ] T012 スマホ実機で演出の強さを確認する（利用者）
+- [X] T012 スマホ実機で演出の強さを確認する（利用者）
